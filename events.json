@@ -2,40 +2,40 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-07",
-  "count": 22,
+  "updatedAt": "2026-12-08",
+  "count": 26,
   "events": [
     {
-      "id": "nps",
-      "org": "국민연금공단",
-      "title": "2026년 홈페이지 만족도 조사",
-      "due": "2026-12-07",
-      "dueTime": "24:00",
-      "announce": "2026-12-09",
-      "prize": "블루투스 무선 이어폰 **100명**",
+      "id": "gangwon",
+      "org": "강원문화재단",
+      "title": "2026 고객만족도 조사",
+      "due": "2026-12-08",
+      "dueTime": "23:59",
+      "announce": "2026-12-11",
+      "prize": "커피 쿠폰 **100명**",
       "meta": [
-        "9문항 약 3분",
-        "이름·휴대전화·주소",
-        "주소는 경품 발송용"
+        "약 10분",
+        "이름·휴대전화",
+        "발표는 인스타·누리집 공지"
       ],
-      "url": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do",
-      "sourceUrl": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do"
+      "url": "https://forms.gle/YoSjWPHdbXJTMw3k6",
+      "sourceUrl": "https://www.gwcf.or.kr/ko/foundation-news/notice.html?action=read&bbsId=BBSMSTR_000000000001&nttId=56779&pageIndex=1"
     },
     {
-      "id": "nl",
-      "org": "국립중앙도서관",
-      "title": "2026 하반기 대표 누리집 이용 만족도 조사",
-      "due": "2026-12-07",
+      "id": "gsquiz",
+      "org": "광주 광산구",
+      "title": "일상 속 일회용품 줄이기 퀴즈",
+      "due": "2026-12-09",
       "dueTime": "24:00",
-      "announce": "2026-12-14",
-      "prize": "커피음료 교환권 **100명**",
+      "announce": "2026-12-11",
+      "prize": "모바일 온누리상품권 5천원 **100명**",
       "meta": [
-        "34문항 약 7분",
-        "이름·휴대전화",
-        "응답이 많으면 조기 마감"
+        "퀴즈 4문항+의견",
+        "이름·휴대전화·주소",
+        "약 3분"
       ],
-      "url": "https://www.nl.go.kr/NL/contents/N41000000000.do?schM=surveyreg&svIdx=840",
-      "sourceUrl": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60007&schM=view"
+      "url": "https://form.naver.com/response/9rbrHEK6CTF",
+      "sourceUrl": "https://pf.kakao.com/_ycvld/posts"
     },
     {
       "id": "drought",
@@ -86,6 +86,22 @@
       "sourceUrl": "https://form.naver.com/response/A9ez79gXKd2"
     },
     {
+      "id": "knai",
+      "org": "국립국어원",
+      "title": "2026 인공지능 말평 이용자 만족도 조사",
+      "due": "2026-12-09",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "네이버페이 포인트 (성실 응답자 선착순, 인원 공지 없음)",
+      "meta": [
+        "약 6분",
+        "서비스 이용 경험자 대상",
+        "경험 없으면 '아니다'로 응답"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform",
+      "sourceUrl": "https://kli.korean.go.kr/m/taskBoardsOrdtm/boardsOrdtm/noticeView.do?recordId=620"
+    },
+    {
       "id": "ekape",
       "org": "축산물품질평가원",
       "title": "홍보 만족도 조사 이벤트",
@@ -134,6 +150,22 @@
       "sourceUrl": "https://form.naver.com/response/JNGZ0eABOxH"
     },
     {
+      "id": "keiti",
+      "org": "한국환경산업기술원",
+      "title": "2026년 홈페이지 사용자 만족도 조사",
+      "due": "2026-12-10",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "샴푸+클렌징바 세트 **160명**",
+      "meta": [
+        "약 6분",
+        "이름·휴대전화·주소",
+        "발표일 공지 없음"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform",
+      "sourceUrl": "https://www.keiti.re.kr"
+    },
+    {
       "id": "ltit",
       "org": "한국문학번역원",
       "title": "대표 웹사이트 이용자 만족도 조사",
@@ -164,6 +196,22 @@
       ],
       "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do",
       "sourceUrl": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do"
+    },
+    {
+      "id": "gs_sns",
+      "org": "광주 광산구",
+      "title": "2026년 광산구 SNS 채널 만족도 조사",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "2026-12-15",
+      "prize": "배달앱 모바일쿠폰 1만원 **100명**",
+      "meta": [
+        "약 7분",
+        "이름·휴대전화",
+        "구독 채널 1개 이상 골라야 함"
+      ],
+      "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+      "sourceUrl": "https://pf.kakao.com/_ycvld/posts"
     },
     {
       "id": "opm",
@@ -244,6 +292,22 @@
       ],
       "url": "https://form.naver.com/response/1zoq55zrvGV",
       "sourceUrl": "https://form.naver.com/response/1zoq55zrvGV"
+    },
+    {
+      "id": "gs_music",
+      "org": "광주 광산구",
+      "title": "제4회 광산뮤직ON페스티벌 시민의견수렴",
+      "due": "2026-12-16",
+      "dueTime": "24:00",
+      "announce": "",
+      "prize": "모바일 커피 쿠폰 1만원 상당 **150명**",
+      "meta": [
+        "26문항 약 8분",
+        "이름·휴대전화",
+        "참여 경험 없어도 응답"
+      ],
+      "url": "https://form.naver.com/response/EP3khT2pyL2",
+      "sourceUrl": "https://pf.kakao.com/_ycvld/posts"
     },
     {
       "id": "mois",

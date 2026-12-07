@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
-  "updatedAt": "2026-12-07",
-  "count": 24,
+  "updatedAt": "2026-12-08",
+  "count": 25,
   "announcements": [
     {
       "id": "ictr",
@@ -16,16 +16,6 @@
       "note": "홈페이지 공지사항에 당첨자 발표 게시"
     },
     {
-      "id": "nps",
-      "org": "국민연금공단",
-      "title": "2026년 홈페이지 만족도 조사",
-      "date": "2026-12-09",
-      "prize": "블루투스 무선 이어폰 100명",
-      "method": "공식 공지·개별 안내",
-      "url": "https://www.nps.or.kr/pnsgdnc/newgdnc/getOHAE0001M0List.do?menuId=MN24000897",
-      "note": "새소식 게시판에 당첨자 명단(PDF)과 개별 문자"
-    },
-    {
       "id": "ekape",
       "org": "축산물품질평가원",
       "title": "홍보 만족도 조사 이벤트",
@@ -34,6 +24,26 @@
       "method": "공식 공지·개별 안내",
       "url": "https://www.ekape.or.kr/board/list.do?menuId=menu149208",
       "note": "공지사항 게시와 개별 안내"
+    },
+    {
+      "id": "gangwon",
+      "org": "강원문화재단",
+      "title": "2026 고객만족도 조사",
+      "date": "2026-12-11",
+      "prize": "커피 쿠폰 100명",
+      "method": "공식 공지",
+      "url": "https://www.gwcf.or.kr/ko/foundation-news/notice.html",
+      "note": "인스타그램·누리집 공지사항에 발표"
+    },
+    {
+      "id": "gsquiz",
+      "org": "광주 광산구",
+      "title": "일상 속 일회용품 줄이기 퀴즈",
+      "date": "2026-12-11",
+      "prize": "모바일 온누리상품권 5천원 100명",
+      "method": "공식 공지",
+      "url": "https://pf.kakao.com/_ycvld/posts",
+      "note": "광산구 카카오톡채널·블로그 게시"
     },
     {
       "id": "kofice",
@@ -56,16 +66,6 @@
       "note": "공지사항에 당첨자 발표"
     },
     {
-      "id": "nl",
-      "org": "국립중앙도서관",
-      "title": "2026 하반기 대표 누리집 이용 만족도 조사",
-      "date": "2026-12-14",
-      "prize": "커피음료 교환권 100명",
-      "method": "공식 공지",
-      "url": "https://www.nl.go.kr/NL/contents/N50601000000.do",
-      "note": "공지공고에 당첨자 명단 게시"
-    },
-    {
       "id": "c24",
       "org": "공정거래위원회 · 소비자24",
       "title": "2026년 소비자24 만족도 조사",
@@ -74,6 +74,16 @@
       "method": "공식 공지",
       "url": "https://www.consumer.go.kr/user/bbs/consumer/1/117/bbsDataList.do",
       "note": "공지사항에 당첨자 발표 게시"
+    },
+    {
+      "id": "gs_sns",
+      "org": "광주 광산구",
+      "title": "2026년 광산구 SNS 채널 만족도 조사",
+      "date": "2026-12-15",
+      "prize": "배달앱 모바일쿠폰 1만원 100명",
+      "method": "공식 공지",
+      "url": "https://pf.kakao.com/_ycvld/posts",
+      "note": "광산구 카카오톡채널·블로그 게시"
     },
     {
       "id": "ktour",
