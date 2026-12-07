@@ -1,0 +1,361 @@
+{
+  "schema": 1,
+  "app": "giveaway-finder",
+  "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
+  "updatedAt": "2026-12-07",
+  "count": 22,
+  "events": [
+    {
+      "id": "nps",
+      "org": "국민연금공단",
+      "title": "2026년 홈페이지 만족도 조사",
+      "due": "2026-12-07",
+      "dueTime": "24:00",
+      "announce": "2026-12-09",
+      "prize": "블루투스 무선 이어폰 **100명**",
+      "meta": [
+        "9문항 약 3분",
+        "이름·휴대전화·주소",
+        "주소는 경품 발송용"
+      ],
+      "url": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do",
+      "sourceUrl": "https://www.nps.or.kr/comm/pop/getOHAH0096P1.do"
+    },
+    {
+      "id": "nl",
+      "org": "국립중앙도서관",
+      "title": "2026 하반기 대표 누리집 이용 만족도 조사",
+      "due": "2026-12-07",
+      "dueTime": "24:00",
+      "announce": "2026-12-14",
+      "prize": "커피음료 교환권 **100명**",
+      "meta": [
+        "34문항 약 7분",
+        "이름·휴대전화",
+        "응답이 많으면 조기 마감"
+      ],
+      "url": "https://www.nl.go.kr/NL/contents/N41000000000.do?schM=surveyreg&svIdx=840",
+      "sourceUrl": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60007&schM=view"
+    },
+    {
+      "id": "drought",
+      "org": "국가가뭄정보포털 · 한국수자원공사",
+      "title": "2026 사용자 만족도 조사",
+      "due": "2026-12-09",
+      "dueTime": "",
+      "announce": "2026-12-14",
+      "prize": "갤럭시 버즈4 프로 **1명** · 에어팟5 **2명** · 스타벅스 1만원 **100명**",
+      "meta": [
+        "약 5분",
+        "휴대전화만 입력",
+        "15문항 · 짧은 서술 2개"
+      ],
+      "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
+      "sourceUrl": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do"
+    },
+    {
+      "id": "ktour",
+      "org": "한국관광공사",
+      "title": "2026 한국관광 콘텐츠랩 이용행태·만족도 조사",
+      "due": "2026-12-09",
+      "dueTime": "",
+      "announce": "2026-12-15",
+      "prize": "네이버페이 1만원 **30명** + 아메리카노 **1,270명**",
+      "meta": [
+        "5~10분",
+        "이름·휴대전화",
+        "당첨 폭 넓음"
+      ],
+      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
+      "sourceUrl": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383"
+    },
+    {
+      "id": "kdca",
+      "org": "질병관리청 · 국가건강정보포털",
+      "title": "국민 제안 캠페인 건강 궁금증 톡(Talk)",
+      "due": "2026-12-09",
+      "dueTime": "18:00",
+      "announce": "2026-12-16",
+      "prize": "모바일 커피 쿠폰 2만원권 **50명**",
+      "meta": [
+        "3쪽 약 5분",
+        "이메일만 입력",
+        "궁금한 건강정보 쓰기"
+      ],
+      "url": "https://form.naver.com/response/A9ez79gXKd2",
+      "sourceUrl": "https://form.naver.com/response/A9ez79gXKd2"
+    },
+    {
+      "id": "ekape",
+      "org": "축산물품질평가원",
+      "title": "홍보 만족도 조사 이벤트",
+      "due": "2026-12-10",
+      "dueTime": "",
+      "announce": "2026-12-11",
+      "prize": "투썸플레이스 5,000원권 **40명**",
+      "meta": [
+        "12문항 약 5분",
+        "'동의' 선택 + 휴대전화만",
+        "10점 척도 10문항"
+      ],
+      "url": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE/viewform",
+      "sourceUrl": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE/viewform"
+    },
+    {
+      "id": "kofice",
+      "org": "한국국제문화교류진흥원 · KOFICE",
+      "title": "한류 조사연구 아카이브 만족도 조사",
+      "due": "2026-12-10",
+      "dueTime": "",
+      "announce": "2026-12-11",
+      "prize": "투썸 아메리카노 **30명**",
+      "meta": [
+        "13문항 약 4분",
+        "이름·휴대전화·이메일",
+        "상품 발송 12월 중순"
+      ],
+      "url": "https://forms.gle/udHx7EH9BjKucCkAA",
+      "sourceUrl": "https://www.archivecenter.net/hallyuresearch/archive/ArchiveBoardPostView.do?board_id=407&board_seq=5"
+    },
+    {
+      "id": "tongyeong",
+      "org": "통영시 · 수산과",
+      "title": "통영 대표 명품 수산물 설문조사",
+      "due": "2026-12-10",
+      "dueTime": "",
+      "announce": "2026-12-23",
+      "prize": "스타벅스 5,000원 교환권 **100명**",
+      "meta": [
+        "약 3분",
+        "이름·연락처·나이·성별·거주지",
+        "폼은 12/11 09:00까지 열려 있음"
+      ],
+      "url": "https://form.naver.com/response/JNGZ0eABOxH",
+      "sourceUrl": "https://form.naver.com/response/JNGZ0eABOxH"
+    },
+    {
+      "id": "ltit",
+      "org": "한국문학번역원",
+      "title": "대표 웹사이트 이용자 만족도 조사",
+      "due": "2026-12-11",
+      "dueTime": "",
+      "announce": "2026-12-22",
+      "prize": "배달의민족 1만원 상당 **50명**",
+      "meta": [
+        "14문항 약 2분",
+        "이름·휴대전화",
+        "1인 1회"
+      ],
+      "url": "https://forms.gle/Cpe4AwimesDYkiww7",
+      "sourceUrl": "https://forms.gle/Cpe4AwimesDYkiww7"
+    },
+    {
+      "id": "c24",
+      "org": "공정거래위원회 · 소비자24",
+      "title": "2026년 소비자24 만족도 조사",
+      "due": "2026-12-12",
+      "dueTime": "",
+      "announce": "2026-12-15",
+      "prize": "투썸플레이스 커피 쿠폰 **100명**",
+      "meta": [
+        "약 3분",
+        "이름·휴대전화",
+        "공지 안 '설문조사 참여하기'로 입장"
+      ],
+      "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do",
+      "sourceUrl": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do"
+    },
+    {
+      "id": "opm",
+      "org": "국무총리비서실",
+      "title": "2026 소통채널 만족도 조사",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "2026-12-15",
+      "prize": "네이버페이 1만원 **550명**",
+      "meta": [
+        "10페이지 약 10분",
+        "이름·연락처",
+        "당첨 인원 가장 많음"
+      ],
+      "url": "https://form.naver.com/response/AOMyFsxvyFC",
+      "sourceUrl": "https://form.naver.com/response/AOMyFsxvyFC"
+    },
+    {
+      "id": "mcst",
+      "org": "문화체육관광부 · 국민소통실",
+      "title": "2026 정부 디지털 소통 활동 온라인 평가",
+      "due": "2026-12-13",
+      "dueTime": "",
+      "announce": "2026-12-17",
+      "prize": "디지털 온누리상품권 3만원 **50명** + 커피 교환권 **450명**",
+      "meta": [
+        "약 3분",
+        "이름·휴대전화·성별·연령·거주지",
+        "경품 발송 12/23"
+      ],
+      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7",
+      "sourceUrl": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
+    },
+    {
+      "id": "uctf",
+      "org": "울산문화관광재단",
+      "title": "2026 고객 만족도조사",
+      "due": "2026-12-13",
+      "dueTime": "",
+      "announce": "",
+      "prize": "커피 쿠폰 5,000원 상당 **200명**",
+      "meta": [
+        "약 2분",
+        "재단 사업·서비스 만족도",
+        "공지에 지역 제한 없음"
+      ],
+      "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
+      "sourceUrl": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1"
+    },
+    {
+      "id": "food",
+      "org": "식품안전정보원",
+      "title": "식품이력 퀴즈 '이력제품 찾아보자!'",
+      "due": "2026-12-14",
+      "dueTime": "",
+      "announce": "2026-12-18",
+      "prize": "아이스 아메리카노 쿠폰 **100명**",
+      "meta": [
+        "퀴즈 1문항",
+        "이름·휴대전화",
+        "힌트 링크에서 정답 확인"
+      ],
+      "url": "https://form.naver.com/response/HrPu3fyxJx1",
+      "sourceUrl": "https://form.naver.com/response/HrPu3fyxJx1"
+    },
+    {
+      "id": "gyeyang",
+      "org": "인천광역시 계양구",
+      "title": "함께 만드는 계양 관광 설문 이벤트",
+      "due": "2026-12-16",
+      "dueTime": "23:30",
+      "announce": "2026-12-21",
+      "prize": "네이버페이 1만원 **100명** + 투썸 아메리카노 **200명**",
+      "meta": [
+        "8쪽 약 10분",
+        "이름·휴대전화·연령대·거주지",
+        "관광 퀴즈 6문제"
+      ],
+      "url": "https://form.naver.com/response/1zoq55zrvGV",
+      "sourceUrl": "https://form.naver.com/response/1zoq55zrvGV"
+    },
+    {
+      "id": "mois",
+      "org": "행정안전부",
+      "title": "착한가격업소·홈페이지 이용자 만족도 조사",
+      "due": "2026-12-16",
+      "dueTime": "",
+      "announce": "",
+      "prize": "아이스크림 1만원 **3명** + 편의점 5천원 **100명**",
+      "meta": [
+        "약 5분",
+        "이름·연령대·휴대전화",
+        "발표는 착한가격업소 누리집 공지"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+    },
+    {
+      "id": "mogef",
+      "org": "성평등가족부",
+      "title": "2026년도 대표 누리집 이용만족도 조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-24",
+      "prize": "커피·제과상품권 1만원 **300명**",
+      "meta": [
+        "13문항 약 3분",
+        "이름·휴대전화",
+        "당첨 인원 많음"
+      ],
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+      "sourceUrl": "https://forms.gle/qBqAYrDdLrEm7ANK9"
+    },
+    {
+      "id": "sse-p",
+      "org": "행정안전부 × 다음",
+      "title": "쉽게 배우는 사회연대경제 — 퍼즐",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-24",
+      "prize": "치킨·피자·커피·메가커피 5천원권 등 **360명**(3개 이벤트 합산)",
+      "meta": [
+        "퍼즐 약 5분",
+        "이름·연락처",
+        "조각을 맞추고 응모"
+      ],
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "sourceUrl": "https://campaign.daum-kg.net/2026sse/"
+    },
+    {
+      "id": "sse-q",
+      "org": "행정안전부 × 다음",
+      "title": "쉽게 배우는 사회연대경제 — 능력고사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-24",
+      "prize": "치킨·피자·커피·메가커피 5천원권 등 **360명**(3개 이벤트 합산)",
+      "meta": [
+        "퀴즈 약 5분",
+        "이름·연락처",
+        "캠페인 페이지에서 바로 응모"
+      ],
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "sourceUrl": "https://campaign.daum-kg.net/2026sse/"
+    },
+    {
+      "id": "sse-t",
+      "org": "행정안전부 × 다음",
+      "title": "쉽게 배우는 사회연대경제 — 타입테스트",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-24",
+      "prize": "치킨·피자·커피·메가커피 5천원권 등 **360명**(3개 이벤트 합산)",
+      "meta": [
+        "테스트 약 3분",
+        "이름·연락처",
+        "결과 화면에서 응모"
+      ],
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "sourceUrl": "https://campaign.daum-kg.net/2026sse/"
+    },
+    {
+      "id": "seoulmetro",
+      "org": "서울교통공사",
+      "title": "교통약자 배려문화·임산부 배려석 설문조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-30",
+      "prize": "올리브영 모바일 상품권 5,000원 **50명**",
+      "meta": [
+        "5쪽 약 5분",
+        "휴대전화·성별·연령대",
+        "휴대전화는 추첨 희망 시"
+      ],
+      "url": "https://form.naver.com/response/ILvbAn4zlZu",
+      "sourceUrl": "https://form.naver.com/response/ILvbAn4zlZu"
+    },
+    {
+      "id": "busan",
+      "org": "부산관광공사 · 비짓부산",
+      "title": "올 겨울, 나에게 필요한 부산처방은?",
+      "due": "2027-01-04",
+      "dueTime": "",
+      "announce": "2027-01-07",
+      "prize": "부산 온기 꾸러미(부기 파우치·타월·비누 등) **150명**",
+      "meta": [
+        "1분",
+        "온천·미식·야경 중 1개 + 장소·이유",
+        "이름·휴대전화·주소"
+      ],
+      "url": "https://form.naver.com/response/1I1QjQVzdER",
+      "sourceUrl": "https://form.naver.com/response/1I1QjQVzdER"
+    }
+  ]
+}
