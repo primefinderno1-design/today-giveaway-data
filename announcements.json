@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "app": "giveaway-finder",
+  "title": "오늘뭐뿌려? · 당첨자 발표 일정",
+  "updatedAt": "2026-12-07",
+  "count": 24,
+  "announcements": [
+    {
+      "id": "ictr",
+      "org": "인천교통공사",
+      "title": "2026 경영성과 BEST10 선호도 조사",
+      "date": "2026-12-09",
+      "prize": "스타벅스 1만원권 10명",
+      "method": "공식 공지",
+      "url": "https://www.ictr.or.kr/main/bbs/bbsMsgList.do?bcd=notice",
+      "note": "홈페이지 공지사항에 당첨자 발표 게시"
+    },
+    {
+      "id": "nps",
+      "org": "국민연금공단",
+      "title": "2026년 홈페이지 만족도 조사",
+      "date": "2026-12-09",
+      "prize": "블루투스 무선 이어폰 100명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.nps.or.kr/pnsgdnc/newgdnc/getOHAE0001M0List.do?menuId=MN24000897",
+      "note": "새소식 게시판에 당첨자 명단(PDF)과 개별 문자"
+    },
+    {
+      "id": "ekape",
+      "org": "축산물품질평가원",
+      "title": "홍보 만족도 조사 이벤트",
+      "date": "2026-12-11",
+      "prize": "투썸플레이스 5,000원권 40명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.ekape.or.kr/board/list.do?menuId=menu149208",
+      "note": "공지사항 게시와 개별 안내"
+    },
+    {
+      "id": "kofice",
+      "org": "한국국제문화교류진흥원(KOFICE)",
+      "title": "한류 조사연구 아카이브 만족도 조사",
+      "date": "2026-12-11",
+      "prize": "투썸 아메리카노 30명",
+      "method": "개별 안내",
+      "url": "https://www.archivecenter.net/hallyuresearch/archive/ArchiveBoard.do?board_id=407",
+      "note": "12/11 이후 순차 안내"
+    },
+    {
+      "id": "drought",
+      "org": "국가가뭄정보포털 · 한국수자원공사",
+      "title": "2026 사용자 만족도 조사",
+      "date": "2026-12-14",
+      "prize": "갤럭시 버즈4 프로 1명·에어팟5 2명·스타벅스 1만원 100명",
+      "method": "공식 공지",
+      "url": "https://www.drought.go.kr/menu/m80/m82.do",
+      "note": "공지사항에 당첨자 발표"
+    },
+    {
+      "id": "nl",
+      "org": "국립중앙도서관",
+      "title": "2026 하반기 대표 누리집 이용 만족도 조사",
+      "date": "2026-12-14",
+      "prize": "커피음료 교환권 100명",
+      "method": "공식 공지",
+      "url": "https://www.nl.go.kr/NL/contents/N50601000000.do",
+      "note": "공지공고에 당첨자 명단 게시"
+    },
+    {
+      "id": "c24",
+      "org": "공정거래위원회 · 소비자24",
+      "title": "2026년 소비자24 만족도 조사",
+      "date": "2026-12-15",
+      "prize": "투썸플레이스 커피 쿠폰 100명",
+      "method": "공식 공지",
+      "url": "https://www.consumer.go.kr/user/bbs/consumer/1/117/bbsDataList.do",
+      "note": "공지사항에 당첨자 발표 게시"
+    },
+    {
+      "id": "ktour",
+      "org": "한국관광공사",
+      "title": "2026 한국관광 콘텐츠랩 이용행태·만족도 조사",
+      "date": "2026-12-15",
+      "prize": "네이버페이 1만원 30명·아이스 아메리카노 1,270명",
+      "method": "개별 안내",
+      "url": "",
+      "note": "당첨자에게 개별 문자 발송"
+    },
+    {
+      "id": "opm",
+      "org": "국무총리비서실",
+      "title": "2026 소통채널 만족도 조사",
+      "date": "2026-12-15",
+      "prize": "네이버페이 1만원 550명",
+      "method": "개별 안내",
+      "url": "",
+      "note": "응모할 때 남긴 연락처로 안내"
+    },
+    {
+      "id": "kdca",
+      "org": "질병관리청 · 국가건강정보포털",
+      "title": "국민 제안 캠페인 건강 궁금증 톡(Talk)",
+      "date": "2026-12-16",
+      "prize": "모바일 커피 쿠폰 2만원권 50명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/notice/noticeView.do?notice_sn=281",
+      "note": "질병관리청 블로그 공지와 개별 안내"
+    },
+    {
+      "id": "mcst",
+      "org": "문화체육관광부 · 국민소통실",
+      "title": "2026 정부 디지털 소통 활동 온라인 평가",
+      "date": "2026-12-17",
+      "prize": "디지털 온누리상품권 3만원 50명·커피 교환권 450명",
+      "method": "공식 공지",
+      "url": "https://www.mcst.go.kr/site/s_notice/notice/noticeList.jsp",
+      "note": "공지에 당첨자 공고, 경품 발송 12/23"
+    },
+    {
+      "id": "e2u",
+      "org": "한국에너지정보문화재단 · E2U",
+      "title": "E2U 퀴즈 + 만족도 조사",
+      "date": "2026-12-18",
+      "prize": "맥북 네오 1명·에어팟 프로3 2명·올리브영 3만원 10명·메가커피 300명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.e-policy.or.kr/web/lay1/bbs/S1T16C17/A/1/list.do",
+      "note": "공지사항 게시와 개별 안내"
+    },
+    {
+      "id": "food",
+      "org": "식품안전정보원 · 식품이력추적관리",
+      "title": "식품이력 퀴즈 '이력제품 찾아보자!'",
+      "date": "2026-12-18",
+      "prize": "아이스 아메리카노 쿠폰 100명",
+      "method": "개별 안내",
+      "url": "https://tfood.go.kr/tfweb/ncs/ncs104List.do?menuCd=0001",
+      "note": "당첨자에게 개별 연락"
+    },
+    {
+      "id": "gyeyang",
+      "org": "인천광역시 계양구",
+      "title": "함께 만드는 계양 관광 설문 이벤트",
+      "date": "2026-12-21",
+      "prize": "네이버페이 1만원 100명·투썸 아메리카노 200명",
+      "method": "공식 공지·개별 안내",
+      "url": "",
+      "note": "계양구청 홈페이지 게시와 개별 안내"
+    },
+    {
+      "id": "ltit",
+      "org": "한국문학번역원",
+      "title": "2026년 하반기 대표 웹사이트 이용자 만족도 조사",
+      "date": "2026-12-22",
+      "prize": "배달의민족 1만원 상당 50명",
+      "method": "공식 공지",
+      "url": "https://www.ltikorea.or.kr/kr/board/notice/boardList.do",
+      "note": "웹사이트 공지사항에 발표"
+    },
+    {
+      "id": "tongyeong",
+      "org": "통영시 · 수산과",
+      "title": "통영 대표 명품 수산물 설문조사",
+      "date": "2026-12-23",
+      "prize": "스타벅스 5,000원 교환권 100명",
+      "method": "공식 공지",
+      "url": "https://www.tongyeong.go.kr/00852/00853/00854.web",
+      "note": "시청 공지사항에 당첨자 발표"
+    },
+    {
+      "id": "mogef",
+      "org": "성평등가족부",
+      "title": "2026년도 대표 누리집 이용만족도 조사",
+      "date": "2026-12-24",
+      "prize": "커피·제과상품권 1만원 300명",
+      "method": "공식 공지",
+      "url": "https://www.mogef.go.kr/cp/cpr/cp_cpr_s001.do?mid=gnr200",
+      "note": "누리집 '당첨자 발표' 게시판"
+    },
+    {
+      "id": "sse",
+      "org": "행정안전부 × 다음",
+      "title": "쉽게 배우는 사회연대경제 (능력고사·타입테스트·퍼즐)",
+      "date": "2026-12-24",
+      "prize": "치킨·피자·커피 등 360명(3개 이벤트 합산)",
+      "method": "공식 공지",
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "note": "12/24 11:00 캠페인 페이지에 발표"
+    },
+    {
+      "id": "seoulmetro",
+      "org": "서울교통공사",
+      "title": "교통약자 배려문화·임산부 배려석 설문조사",
+      "date": "2026-12-30",
+      "prize": "올리브영 모바일 상품권 5,000원 50명",
+      "method": "개별 안내",
+      "url": "",
+      "note": "공사 공고와 개별 안내"
+    },
+    {
+      "id": "busan",
+      "org": "부산관광공사 · 비짓부산",
+      "title": "올 겨울, 나에게 필요한 부산처방은?",
+      "date": "2027-01-07",
+      "prize": "부산 온기 꾸러미 150명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.visitbusan.net/board/list.do?boardId=BBS_0000001&menuCd=DOM_000000204001000000",
+      "note": "비짓부산 공지와 개별 안내"
+    },
+    {
+      "id": "childcare",
+      "org": "한국영유아보육·교육진흥원 · 아이사랑",
+      "title": "2026년 대국민 데이터 제공 만족도 조사",
+      "date": "",
+      "prize": "GS25 모바일 상품권 1만원 170명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.childcare.go.kr/?menuno=326",
+      "note": "12월 중순 발표 · 공지사항 확인"
+    },
+    {
+      "id": "goodprice",
+      "org": "행정안전부 · 착한가격업소",
+      "title": "착한가격업소·홈페이지 이용자 만족도 조사",
+      "date": "",
+      "prize": "아이스크림 1만원 3명·편의점 5천원 100명",
+      "method": "공식 공지",
+      "url": "https://www.goodprice.go.kr/cmnt/boardList.do?bbsId=BBSCTT_00101",
+      "note": "발표일 미정 · 누리집 공지사항"
+    },
+    {
+      "id": "mois",
+      "org": "행정안전부",
+      "title": "2026 대표 홈페이지 이용자 만족도 조사",
+      "date": "",
+      "prize": "커피 교환권 1만원 200명",
+      "method": "공식 공지",
+      "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardList.do?bbsId=BBSMSTR_000000000006",
+      "note": "발표일 미정 · 새소식 '알립니다' 게시"
+    },
+    {
+      "id": "uctf",
+      "org": "울산문화관광재단",
+      "title": "2026 고객 만족도조사",
+      "date": "",
+      "prize": "커피 쿠폰 5,000원 상당 200명",
+      "method": "공식 공지",
+      "url": "https://www.uctf.or.kr/board/notice",
+      "note": "발표일 미정 · 공지사항 확인"
+    }
+  ]
+}
