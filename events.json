@@ -2,25 +2,9 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-08",
-  "count": 26,
+  "updatedAt": "2026-12-09",
+  "count": 31,
   "events": [
-    {
-      "id": "gangwon",
-      "org": "강원문화재단",
-      "title": "2026 고객만족도 조사",
-      "due": "2026-12-08",
-      "dueTime": "23:59",
-      "announce": "2026-12-11",
-      "prize": "커피 쿠폰 **100명**",
-      "meta": [
-        "약 10분",
-        "이름·휴대전화",
-        "발표는 인스타·누리집 공지"
-      ],
-      "url": "https://forms.gle/YoSjWPHdbXJTMw3k6",
-      "sourceUrl": "https://www.gwcf.or.kr/ko/foundation-news/notice.html?action=read&bbsId=BBSMSTR_000000000001&nttId=56779&pageIndex=1"
-    },
     {
       "id": "gsquiz",
       "org": "광주 광산구",
@@ -198,6 +182,22 @@
       "sourceUrl": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5425.do"
     },
     {
+      "id": "daeguopera",
+      "org": "대구오페라하우스",
+      "title": "2026 SNS 채널 만족도 조사",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "2026-12-14",
+      "prize": "배달의민족 1만원권 **10명** · 커피 기프티콘 **30명**",
+      "meta": [
+        "네이버폼 · 로그인 없음",
+        "SNS 구독 채널 1개 이상 필수",
+        "이름·연령·거주지·휴대전화"
+      ],
+      "url": "https://form.naver.com/response/FJiuGBYjWI0",
+      "sourceUrl": "https://form.naver.com/response/FJiuGBYjWI0"
+    },
+    {
       "id": "gs_sns",
       "org": "광주 광산구",
       "title": "2026년 광산구 SNS 채널 만족도 조사",
@@ -246,6 +246,22 @@
       "sourceUrl": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
     },
     {
+      "id": "cnosm",
+      "org": "국립청주해양과학관",
+      "title": "개관 기념 대국민 슬로건 3차 국민투표",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "",
+      "prize": "모바일 커피 쿠폰 **24명**",
+      "meta": [
+        "네이버폼 · 로그인 없음",
+        "후보 10선 중 1개 선택",
+        "1인 1회 · 이름·휴대전화"
+      ],
+      "url": "https://form.naver.com/response/Y8LNyh6fQP",
+      "sourceUrl": "https://www.cnosm.or.kr/board/view?boardId=BOARD00123&menuKey=LAb6CuIhDg&titleId=ssMj4gVFs4"
+    },
+    {
       "id": "uctf",
       "org": "울산문화관광재단",
       "title": "2026 고객 만족도조사",
@@ -262,6 +278,22 @@
       "sourceUrl": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1"
     },
     {
+      "id": "ssal",
+      "org": "사단법인 한국쌀산업연합회",
+      "title": "2026 쌀력고사 듣기평가 이벤트",
+      "due": "2026-12-14",
+      "dueTime": "",
+      "announce": "2026-12-17",
+      "prize": "네이버페이 포인트 5천원권 **1,000명**",
+      "meta": [
+        "구글폼 · 로그인 없음",
+        "퀴즈 4문항 · 휴대전화만",
+        "발표 12/17 개별 발송"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "sourceUrl": "https://vo.la/qCeD78L"
+    },
+    {
       "id": "food",
       "org": "식품안전정보원",
       "title": "식품이력 퀴즈 '이력제품 찾아보자!'",
@@ -276,6 +308,22 @@
       ],
       "url": "https://form.naver.com/response/HrPu3fyxJx1",
       "sourceUrl": "https://form.naver.com/response/HrPu3fyxJx1"
+    },
+    {
+      "id": "koddi",
+      "org": "한국장애인개발원",
+      "title": "2026년 인지도 설문조사 이벤트",
+      "due": "2026-12-14",
+      "dueTime": "",
+      "announce": "",
+      "prize": "배달의민족 상품권 1만원권 **50명**",
+      "meta": [
+        "네이버폼 · 로그인 없음",
+        "13문항 약 3~5분",
+        "처음 알게 된 분도 참여"
+      ],
+      "url": "https://form.naver.com/response/32V4aoW4jX8",
+      "sourceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd"
     },
     {
       "id": "gyeyang",
@@ -324,6 +372,22 @@
       ],
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
       "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+    },
+    {
+      "id": "ktc",
+      "org": "산업통상부 무역위원회",
+      "title": "2026년 홈페이지 만족도 설문조사 이벤트",
+      "due": "2026-12-18",
+      "dueTime": "",
+      "announce": "",
+      "prize": "모바일 상품권 1만원 상당 **150명**",
+      "meta": [
+        "최근 1년 내 이용자 대상",
+        "이름·휴대전화",
+        "이용 경험 없으면 설문 종료"
+      ],
+      "url": "https://survey.panel.co.kr/156658",
+      "sourceUrl": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23&pageIndex=1&searchCondition=&searchKeyword="
     },
     {
       "id": "mogef",
@@ -404,6 +468,22 @@
       ],
       "url": "https://form.naver.com/response/ILvbAn4zlZu",
       "sourceUrl": "https://form.naver.com/response/ILvbAn4zlZu"
+    },
+    {
+      "id": "mpva",
+      "org": "국가보훈부 · 보훈문화 종합 포털",
+      "title": "12월 보훈문화 종합 포털 퀴즈",
+      "due": "2026-12-22",
+      "dueTime": "23:30",
+      "announce": "2026-12-23",
+      "prize": "선물(모바일 상품권) **100명**",
+      "meta": [
+        "네이버폼 · 로그인 없음",
+        "초성 퀴즈 2문항 약 3분",
+        "이름·연락처"
+      ],
+      "url": "https://form.naver.com/response/CkfCVXOWgEk",
+      "sourceUrl": "https://culture.mpva.go.kr/actv/cult/198"
     },
     {
       "id": "busan",

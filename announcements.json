@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
-  "updatedAt": "2026-12-08",
-  "count": 25,
+  "updatedAt": "2026-12-09",
+  "count": 29,
   "announcements": [
     {
       "id": "ictr",
@@ -126,6 +126,16 @@
       "note": "공지에 당첨자 공고, 경품 발송 12/23"
     },
     {
+      "id": "ssal",
+      "org": "사단법인 한국쌀산업연합회",
+      "title": "2026 쌀력고사 듣기평가 이벤트",
+      "date": "2026-12-17",
+      "prize": "네이버페이 포인트 5천원권 1,000명",
+      "method": "개별 안내",
+      "url": "https://vo.la/qCeD78L",
+      "note": "12/17 당첨자에게 개별 발송"
+    },
+    {
       "id": "e2u",
       "org": "한국에너지정보문화재단 · E2U",
       "title": "E2U 퀴즈 + 만족도 조사",
@@ -164,6 +174,16 @@
       "method": "공식 공지",
       "url": "https://www.ltikorea.or.kr/kr/board/notice/boardList.do",
       "note": "웹사이트 공지사항에 발표"
+    },
+    {
+      "id": "mpva",
+      "org": "국가보훈부 · 보훈문화 종합 포털",
+      "title": "12월 보훈문화 종합 포털 퀴즈",
+      "date": "2026-12-23",
+      "prize": "선물(모바일 상품권) 100명",
+      "method": "공식 공지",
+      "url": "https://culture.mpva.go.kr/actv/cult/198",
+      "note": "12/23 보훈문화 종합 포털 공지사항 게시"
     },
     {
       "id": "tongyeong",
@@ -226,6 +246,16 @@
       "note": "12월 중순 발표 · 공지사항 확인"
     },
     {
+      "id": "cnosm",
+      "org": "국립청주해양과학관",
+      "title": "개관 기념 대국민 슬로건 3차 국민투표",
+      "date": "",
+      "prize": "모바일 커피 쿠폰 24명",
+      "method": "공식 공지",
+      "url": "https://www.cnosm.or.kr/board/view?boardId=BOARD00123&menuKey=LAb6CuIhDg&titleId=ssMj4gVFs4",
+      "note": "12월 중 누리집·공식 SNS에 결과와 당첨자 공지"
+    },
+    {
       "id": "goodprice",
       "org": "행정안전부 · 착한가격업소",
       "title": "착한가격업소·홈페이지 이용자 만족도 조사",
@@ -234,6 +264,16 @@
       "method": "공식 공지",
       "url": "https://www.goodprice.go.kr/cmnt/boardList.do?bbsId=BBSCTT_00101",
       "note": "발표일 미정 · 누리집 공지사항"
+    },
+    {
+      "id": "koddi",
+      "org": "한국장애인개발원",
+      "title": "2026년 인지도 설문조사 이벤트",
+      "date": "",
+      "prize": "배달의민족 상품권 1만원권 50명",
+      "method": "개별 안내",
+      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd",
+      "note": "발표일 공지 없음 · 12월 중 당첨자 개별 발송"
     },
     {
       "id": "mois",
