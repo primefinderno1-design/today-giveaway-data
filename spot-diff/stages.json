@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "app": "spot-diff",
+ "title": "틀린그림찾기 · 원격 스테이지",
+ "updatedAt": "2026-12-09",
+ "count": 4,
+ "stages": [
+  {
+   "key": "hanok",
+   "name": "한옥 찻집",
+   "level": "쉬움",
+   "order": 9,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d9a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d9b.jpg",
+   "spots": [
+    {
+     "x": 53.5,
+     "y": 141.1,
+     "r": 7.0
+    },
+    {
+     "x": 28.7,
+     "y": 148.6,
+     "r": 7.0
+    },
+    {
+     "x": 226.4,
+     "y": 140.9,
+     "r": 7.0
+    },
+    {
+     "x": 214.7,
+     "y": 104.6,
+     "r": 7.1
+    },
+    {
+     "x": 78.7,
+     "y": 85.5,
+     "r": 9.0
+    }
+   ]
+  },
+  {
+   "key": "rooftop",
+   "name": "도심 루프탑 카페",
+   "level": "보통",
+   "order": 10,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d10a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d10b.jpg",
+   "spots": [
+    {
+     "x": 209.8,
+     "y": 89.2,
+     "r": 13.1
+    },
+    {
+     "x": 37.9,
+     "y": 71.6,
+     "r": 17.0
+    },
+    {
+     "x": 57.1,
+     "y": 180.0,
+     "r": 14.1
+    },
+    {
+     "x": 68.6,
+     "y": 125.0,
+     "r": 8.3
+    },
+    {
+     "x": 268.3,
+     "y": 169.4,
+     "r": 15.6
+    },
+    {
+     "x": 304.9,
+     "y": 95.8,
+     "r": 12.1
+    }
+   ]
+  },
+  {
+   "key": "aquarium",
+   "name": "산호 수족관",
+   "level": "어려움",
+   "order": 11,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d11a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d11b.jpg",
+   "spots": [
+    {
+     "x": 98.4,
+     "y": 135.1,
+     "r": 17.0
+    },
+    {
+     "x": 113.0,
+     "y": 95.8,
+     "r": 10.6
+    },
+    {
+     "x": 25.7,
+     "y": 130.0,
+     "r": 15.9
+    },
+    {
+     "x": 279.4,
+     "y": 185.1,
+     "r": 7.0
+    },
+    {
+     "x": 139.2,
+     "y": 170.9,
+     "r": 9.4
+    },
+    {
+     "x": 53.5,
+     "y": 166.3,
+     "r": 10.0
+    },
+    {
+     "x": 199.7,
+     "y": 63.5,
+     "r": 7.0
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "name": "야시장 먹자골목",
+   "level": "어려움",
+   "order": 12,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d12a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d12b.jpg",
+   "spots": [
+    {
+     "x": 241.6,
+     "y": 72.5,
+     "r": 14.1
+    },
+    {
+     "x": 94.0,
+     "y": 87.1,
+     "r": 7.0
+    },
+    {
+     "x": 118.7,
+     "y": 89.2,
+     "r": 12.8
+    },
+    {
+     "x": 64.6,
+     "y": 137.5,
+     "r": 17.0
+    },
+    {
+     "x": 263.7,
+     "y": 137.3,
+     "r": 17.0
+    },
+    {
+     "x": 210.2,
+     "y": 104.8,
+     "r": 7.0
+    },
+    {
+     "x": 36.8,
+     "y": 52.8,
+     "r": 11.8
+    }
+   ]
+  }
+ ]
+}
