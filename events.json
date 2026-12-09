@@ -2,89 +2,9 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "count": 31,
   "events": [
-    {
-      "id": "gsquiz",
-      "org": "광주 광산구",
-      "title": "일상 속 일회용품 줄이기 퀴즈",
-      "due": "2026-12-09",
-      "dueTime": "24:00",
-      "announce": "2026-12-11",
-      "prize": "모바일 온누리상품권 5천원 **100명**",
-      "meta": [
-        "퀴즈 4문항+의견",
-        "이름·휴대전화·주소",
-        "약 3분"
-      ],
-      "url": "https://form.naver.com/response/9rbrHEK6CTF",
-      "sourceUrl": "https://pf.kakao.com/_ycvld/posts"
-    },
-    {
-      "id": "drought",
-      "org": "국가가뭄정보포털 · 한국수자원공사",
-      "title": "2026 사용자 만족도 조사",
-      "due": "2026-12-09",
-      "dueTime": "",
-      "announce": "2026-12-14",
-      "prize": "갤럭시 버즈4 프로 **1명** · 에어팟5 **2명** · 스타벅스 1만원 **100명**",
-      "meta": [
-        "약 5분",
-        "휴대전화만 입력",
-        "15문항 · 짧은 서술 2개"
-      ],
-      "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
-      "sourceUrl": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do"
-    },
-    {
-      "id": "ktour",
-      "org": "한국관광공사",
-      "title": "2026 한국관광 콘텐츠랩 이용행태·만족도 조사",
-      "due": "2026-12-09",
-      "dueTime": "",
-      "announce": "2026-12-15",
-      "prize": "네이버페이 1만원 **30명** + 아메리카노 **1,270명**",
-      "meta": [
-        "5~10분",
-        "이름·휴대전화",
-        "당첨 폭 넓음"
-      ],
-      "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383",
-      "sourceUrl": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383"
-    },
-    {
-      "id": "kdca",
-      "org": "질병관리청 · 국가건강정보포털",
-      "title": "국민 제안 캠페인 건강 궁금증 톡(Talk)",
-      "due": "2026-12-09",
-      "dueTime": "18:00",
-      "announce": "2026-12-16",
-      "prize": "모바일 커피 쿠폰 2만원권 **50명**",
-      "meta": [
-        "3쪽 약 5분",
-        "이메일만 입력",
-        "궁금한 건강정보 쓰기"
-      ],
-      "url": "https://form.naver.com/response/A9ez79gXKd2",
-      "sourceUrl": "https://form.naver.com/response/A9ez79gXKd2"
-    },
-    {
-      "id": "knai",
-      "org": "국립국어원",
-      "title": "2026 인공지능 말평 이용자 만족도 조사",
-      "due": "2026-12-09",
-      "dueTime": "23:59",
-      "announce": "",
-      "prize": "네이버페이 포인트 (성실 응답자 선착순, 인원 공지 없음)",
-      "meta": [
-        "약 6분",
-        "서비스 이용 경험자 대상",
-        "경험 없으면 '아니다'로 응답"
-      ],
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ/viewform",
-      "sourceUrl": "https://kli.korean.go.kr/m/taskBoardsOrdtm/boardsOrdtm/noticeView.do?recordId=620"
-    },
     {
       "id": "ekape",
       "org": "축산물품질평가원",
@@ -374,6 +294,54 @@
       "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
     },
     {
+      "id": "acrc",
+      "org": "국민권익위원회",
+      "title": "2026년 대표 홈페이지 이용자 만족도 조사",
+      "due": "2026-12-17",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "모바일 상품권 5,000원 **50명**",
+      "meta": [
+        "약 5분",
+        "이름·휴대전화",
+        "12문항"
+      ],
+      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
+      "sourceUrl": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
+    },
+    {
+      "id": "seocho",
+      "org": "서초여성가족플라자 잠원센터",
+      "title": "2026년 12월호 서초구 통계 OX 퀴즈",
+      "due": "2026-12-18",
+      "dueTime": "",
+      "announce": "2026-12-21",
+      "prize": "커피 기프티콘 (인원 미공지)",
+      "meta": [
+        "약 3분",
+        "이름·연락처",
+        "OX 2문항"
+      ],
+      "url": "https://form.naver.com/response/85YnVNpouhk",
+      "sourceUrl": "https://pf.kakao.com/_ZeJMC"
+    },
+    {
+      "id": "korad",
+      "org": "한국원자력환경공단",
+      "title": "2026년 2차 누리집 만족도 조사",
+      "due": "2026-12-18",
+      "dueTime": "",
+      "announce": "",
+      "prize": "투썸플레이스 아메리카노 기프티콘 **100명**",
+      "meta": [
+        "약 5분",
+        "이름·휴대전화",
+        "10~14문항"
+      ],
+      "url": "https://form.naver.com/response/F4WAPuqiNFq",
+      "sourceUrl": "https://www.korad.or.kr/korad/board/view.do?board_idx=1332752&manage_idx=22&menu_idx=54&rowCount=10"
+    },
+    {
       "id": "ktc",
       "org": "산업통상부 무역위원회",
       "title": "2026년 홈페이지 만족도 설문조사 이벤트",
@@ -388,6 +356,22 @@
       ],
       "url": "https://survey.panel.co.kr/156658",
       "sourceUrl": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23&pageIndex=1&searchCondition=&searchKeyword="
+    },
+    {
+      "id": "kjobworld",
+      "org": "한국잡월드",
+      "title": "2026년 누리집 이용 만족도 조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-23",
+      "prize": "올리브영 모바일상품권 2만원권 **30명**",
+      "meta": [
+        "약 5분",
+        "이름·휴대전화",
+        "4쪽 15문항"
+      ],
+      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+      "sourceUrl": "https://www.koreajobworld.or.kr/boardView.do?bid=1&idx=56310&mid=42&portalMenuNo=39"
     },
     {
       "id": "mogef",
@@ -484,6 +468,22 @@
       ],
       "url": "https://form.naver.com/response/CkfCVXOWgEk",
       "sourceUrl": "https://culture.mpva.go.kr/actv/cult/198"
+    },
+    {
+      "id": "donghak",
+      "org": "동학농민혁명기념재단",
+      "title": "2026년 12월 홈페이지 퀴즈 이벤트",
+      "due": "2026-12-25",
+      "dueTime": "",
+      "announce": "",
+      "prize": "네이버페이 상품권 1만원권 **30명**",
+      "meta": [
+        "약 3분",
+        "이름·휴대전화",
+        "객관식 1문항"
+      ],
+      "url": "https://www.cdpr.go.kr/main/?menu=346&mode=write&no=23",
+      "sourceUrl": "https://www.cdpr.go.kr/main/?menu=346"
     },
     {
       "id": "busan",
