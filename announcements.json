@@ -12,8 +12,10 @@
       "date": "2026-12-09",
       "prize": "스타벅스 1만원권 10명",
       "method": "공식 공지",
-      "url": "https://www.ictr.or.kr/main/bbs/bbsMsgList.do?bcd=notice",
-      "note": "홈페이지 공지사항에 당첨자 발표 게시"
+      "status": "발표됨",
+      "url": "https://blog.naver.com/iammetro/224509484507",
+      "note": "발표됨 · 12/9 공식블로그에 당첨자 발표(명단 이미지)",
+      "announcedAt": "2026-12-09"
     },
     {
       "id": "ekape",
