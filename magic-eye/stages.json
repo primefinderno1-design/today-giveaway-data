@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-09",
+ "stages": [
+  {
+   "key": "n7",
+   "no": 1,
+   "answer": "숫자 7"
+  },
+  {
+   "key": "heart",
+   "no": 2,
+   "answer": "하트"
+  },
+  {
+   "key": "star",
+   "no": 3,
+   "answer": "별"
+  },
+  {
+   "key": "moon",
+   "no": 4,
+   "answer": "초승달"
+  },
+  {
+   "key": "butterfly",
+   "no": 5,
+   "answer": "나비"
+  },
+  {
+   "key": "whale",
+   "no": 6,
+   "answer": "고래"
+  },
+  {
+   "key": "crown",
+   "no": 7,
+   "answer": "왕관"
+  },
+  {
+   "key": "key",
+   "no": 8,
+   "answer": "열쇠"
+  },
+  {
+   "key": "trex",
+   "no": 9,
+   "answer": "티라노사우루스"
+  },
+  {
+   "key": "rocket",
+   "no": 10,
+   "answer": "로켓"
+  },
+  {
+   "key": "diamond",
+   "no": 11,
+   "answer": "다이아몬드"
+  },
+  {
+   "key": "love",
+   "no": 12,
+   "answer": "LOVE"
+  },
+  {
+   "key": "fish",
+   "no": 13,
+   "level": "hard",
+   "levelName": "어려움",
+   "answer": "물고기",
+   "options": [
+    "물고기",
+    "잠수함",
+    "오리",
+    "새"
+   ],
+   "hint": "물속을 헤엄치는 동물. 오른쪽에 갈라진 꼬리지느러미가 있어.",
+   "success": 27,
+   "t3": 18,
+   "t2": 28,
+   "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s13.png",
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v13.png"
+  },
+  {
+   "key": "umbrella",
+   "no": 14,
+   "level": "hard",
+   "levelName": "어려움",
+   "answer": "우산",
+   "options": [
+    "버섯",
+    "우산",
+    "그물",
+    "종"
+   ],
+   "hint": "비 올 때 펼쳐 드는 것. 둥근 덮개 아래 자루가 달렸어.",
+   "success": 31,
+   "t3": 17,
+   "t2": 26,
+   "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s14.png",
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v14.png"
+  },
+  {
+   "key": "house",
+   "no": 15,
+   "level": "hard",
+   "levelName": "어려움",
+   "answer": "집",
+   "options": [
+    "집",
+    "상자",
+    "교회",
+    "가방"
+   ],
+   "hint": "지붕이 뾰족한 네모. 사람이 사는 곳이야.",
+   "success": 38,
+   "t3": 16,
+   "t2": 25,
+   "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s15.png",
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v15.png"
+  },
+  {
+   "key": "note",
+   "no": 16,
+   "level": "bonus",
+   "levelName": "초고난도",
+   "answer": "음표",
+   "options": [
+    "음표",
+    "깃발",
+    "열쇠",
+    "숟가락"
+   ],
+   "hint": "노래를 부르는 기호. 동그란 머리에 기둥과 깃이 달렸어.",
+   "success": 15,
+   "t3": 22,
+   "t2": 34,
+   "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s16.png",
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v16.png",
+   "challenge": "초고난도 · 보이면 인정"
+  }
+ ]
+}
