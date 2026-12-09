@@ -79,7 +79,8 @@
    "t3": 18,
    "t2": 28,
    "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s13.png",
-   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v13.png"
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v13.png",
+   "shape": "fish"
   },
   {
    "key": "umbrella",
@@ -98,7 +99,8 @@
    "t3": 17,
    "t2": 26,
    "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s14.png",
-   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v14.png"
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v14.png",
+   "shape": "umbrella"
   },
   {
    "key": "house",
@@ -117,7 +119,8 @@
    "t3": 16,
    "t2": 25,
    "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s15.png",
-   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v15.png"
+   "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v15.png",
+   "shape": "house"
   },
   {
    "key": "note",
@@ -137,7 +140,8 @@
    "t2": 34,
    "img": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/s16.png",
    "preview": "https://primefinderno1-design.github.io/today-giveaway-data/magic-eye/art/v16.png",
-   "challenge": "초고난도 · 보이면 인정"
+   "challenge": "초고난도 · 보이면 인정",
+   "shape": "note"
   }
  ]
 }
