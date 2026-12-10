@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-10",
-  "count": 31,
+  "updatedAt": "2026-12-11",
+  "count": 36,
   "events": [
     {
       "id": "ekape",
@@ -150,6 +150,22 @@
       "sourceUrl": "https://form.naver.com/response/AOMyFsxvyFC"
     },
     {
+      "id": "icpa_web",
+      "org": "인천항만공사",
+      "title": "2026년 대국민 웹서비스 고객만족도 조사",
+      "due": "2026-12-13",
+      "dueTime": "",
+      "announce": "2026-12-17",
+      "prize": "스타벅스 아메리카노 기프티콘 **200명**",
+      "meta": [
+        "30문항 내외 약 5~8분",
+        "이름·휴대전화",
+        "4개 사이트 중 1곳 · 12/17 일괄 발송"
+      ],
+      "url": "https://srv.sthp.kr/survey/20260453/",
+      "sourceUrl": "https://www.icpa.or.kr/article/view.do?articleKey=33119&boardKey=213&menuKey=3988"
+    },
+    {
       "id": "mcst",
       "org": "문화체육관광부 · 국민소통실",
       "title": "2026 정부 디지털 소통 활동 온라인 평가",
@@ -166,6 +182,38 @@
       "sourceUrl": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7"
     },
     {
+      "id": "asan_quiz",
+      "org": "아산시설관리공단",
+      "title": "세계 반부패·인권의 날 기념 청렴 퀴즈",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "",
+      "prize": "커피 기프티콘 **20명**",
+      "meta": [
+        "청렴·인권 10문항 약 5분",
+        "이름·휴대전화",
+        "발표일 공지 없음"
+      ],
+      "url": "https://form.naver.com/response/75y8lf0jjrb",
+      "sourceUrl": "https://www.instagram.com/p/DgopA_9Mdwi/"
+    },
+    {
+      "id": "bpanorth",
+      "org": "부산항만공사",
+      "title": "북항 재개발사업 국민체감도 설문조사",
+      "due": "2026-12-13",
+      "dueTime": "24:00",
+      "announce": "",
+      "prize": "커피 쿠폰 **50명**",
+      "meta": [
+        "22문항 6페이지 약 8분",
+        "만 19세 이상 누구나",
+        "이름·연락처·이메일"
+      ],
+      "url": "https://form.naver.com/response/4Jz7MccI3Pr",
+      "sourceUrl": "https://form.naver.com/response/4Jz7MccI3Pr"
+    },
+    {
       "id": "cnosm",
       "org": "국립청주해양과학관",
       "title": "개관 기념 대국민 슬로건 3차 국민투표",
@@ -180,6 +228,22 @@
       ],
       "url": "https://form.naver.com/response/Y8LNyh6fQP",
       "sourceUrl": "https://www.cnosm.or.kr/board/view?boardId=BOARD00123&menuKey=LAb6CuIhDg&titleId=ssMj4gVFs4"
+    },
+    {
+      "id": "sejong",
+      "org": "세종학당재단",
+      "title": "2026 누리집 이용자 만족도 조사",
+      "due": "2026-12-13",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "네이버페이 1만원 또는 아마존 기프트카드 **$10 · 30명**",
+      "meta": [
+        "약 5분 · 모아폼",
+        "로그인 없음",
+        "자동 응답 방지 확인 단계"
+      ],
+      "url": "https://moaform.com/q/WWKopr",
+      "sourceUrl": "https://www.ksif.or.kr/index.do?lang=kor"
     },
     {
       "id": "uctf",
@@ -244,6 +308,22 @@
       ],
       "url": "https://form.naver.com/response/32V4aoW4jX8",
       "sourceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd"
+    },
+    {
+      "id": "bpa10",
+      "org": "부산항만공사",
+      "title": "2026년 부산항 10대 성과 온라인 투표",
+      "due": "2026-12-16",
+      "dueTime": "",
+      "announce": "2026-12-21",
+      "prize": "커피 기프티콘 **100명**",
+      "meta": [
+        "15개 후보 중 3개 선택",
+        "약 2분 · 휴대전화만",
+        "12/21 추첨·개별 발송"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+      "sourceUrl": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000027&dataSid=37204&menuCd=DOM_000000105001001000"
     },
     {
       "id": "gyeyang",
