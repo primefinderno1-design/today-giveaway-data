@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
-  "updatedAt": "2026-12-09",
-  "count": 29,
+  "updatedAt": "2026-12-10",
+  "count": 30,
   "announcements": [
     {
       "id": "ictr",
@@ -15,6 +15,18 @@
       "status": "발표됨",
       "url": "https://blog.naver.com/iammetro/224509484507",
       "note": "발표됨 · 12/9 공식블로그에 당첨자 발표(명단 이미지)",
+      "announcedAt": "2026-12-09"
+    },
+    {
+      "id": "nps",
+      "org": "국민연금공단",
+      "title": "2026년 홈페이지 만족도 조사",
+      "date": "2026-12-09",
+      "prize": "블루투스 무선 이어폰 100명",
+      "method": "공식 공지·개별 안내",
+      "status": "발표됨",
+      "url": "https://www.nps.or.kr/pnsgdnc/newgdnc/getOHAE0001M1.do?menuId=MN24000897&pstId=ZZ202600000000001355&hmpgCd=01&hmpgBbsCd=BS20240137&sortSe=FR&pageIndex=1&searchText=&searchGbu=",
+      "note": "발표됨 · 12/9 새소식에 당첨자 100명 발표(명단 첨부)·경품 12/17 순차 발송",
       "announcedAt": "2026-12-09"
     },
     {
