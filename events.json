@@ -3,7 +3,7 @@
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
   "updatedAt": "2026-12-12",
-  "count": 37,
+  "count": 39,
   "events": [
     {
       "id": "ekape",
@@ -374,22 +374,6 @@
       "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
     },
     {
-      "id": "acrc",
-      "org": "국민권익위원회",
-      "title": "2026년 대표 홈페이지 이용자 만족도 조사",
-      "due": "2026-12-17",
-      "dueTime": "23:59",
-      "announce": "",
-      "prize": "모바일 상품권 5,000원 **50명**",
-      "meta": [
-        "약 5분",
-        "이름·휴대전화",
-        "12문항"
-      ],
-      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
-      "sourceUrl": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
-    },
-    {
       "id": "jeonbuk",
       "org": "전북특별자치도",
       "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
@@ -404,6 +388,22 @@
       ],
       "url": "https://form.naver.com/response/vKFNt9BtzK",
       "sourceUrl": "https://form.naver.com/response/vKFNt9BtzK"
+    },
+    {
+      "id": "acrc",
+      "org": "국민권익위원회",
+      "title": "2026년 대표 홈페이지 이용자 만족도 조사",
+      "due": "2026-12-17",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "모바일 상품권 5,000원 **50명**",
+      "meta": [
+        "약 5분",
+        "이름·휴대전화",
+        "12문항"
+      ],
+      "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
+      "sourceUrl": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
     },
     {
       "id": "seocho",
@@ -468,6 +468,38 @@
       ],
       "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
       "sourceUrl": "https://www.koreajobworld.or.kr/boardView.do?bid=1&idx=56310&mid=42&portalMenuNo=39"
+    },
+    {
+      "id": "smg_home",
+      "org": "새만금개발공사",
+      "title": "홈페이지 만족도 조사 이벤트",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-23",
+      "prize": "이디야커피 아이스 아메리카노 모바일 상품권 **60명**",
+      "meta": [
+        "17문항 약 5분",
+        "이름·연락처·개인정보 동의",
+        "누리집 만족도 조사 이벤트"
+      ],
+      "url": "https://form.naver.com/response/JwRc40jOXhC",
+      "sourceUrl": "https://blog.naver.com/sdco123/224512098527"
+    },
+    {
+      "id": "smg_sns",
+      "org": "새만금개발공사",
+      "title": "SNS 만족도 조사 이벤트",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-23",
+      "prize": "BBQ 황금올리브치킨+콜라 **5명** · 컴포즈커피 아메리카노 **40명**",
+      "meta": [
+        "16문항 약 4분",
+        "이름·연락처·개인정보 동의",
+        "인스타·블로그 등 SNS 팔로우 이벤트"
+      ],
+      "url": "https://form.naver.com/response/HZwQYgDCD8g",
+      "sourceUrl": "https://blog.naver.com/sdco123/224512375570"
     },
     {
       "id": "mogef",

@@ -3,7 +3,7 @@
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
   "updatedAt": "2026-12-12",
-  "count": 35,
+  "count": 37,
   "announcements": [
     {
       "id": "ictr",
@@ -224,6 +224,26 @@
       "method": "공식 공지",
       "url": "https://culture.mpva.go.kr/actv/cult/198",
       "note": "12/23 보훈문화 종합 포털 공지사항 게시"
+    },
+    {
+      "id": "smg_home",
+      "org": "새만금개발공사",
+      "title": "홈페이지 만족도 조사 이벤트",
+      "date": "2026-12-23",
+      "prize": "이디야커피 아이스 아메리카노 모바일 상품권 60명",
+      "method": "공식 공지",
+      "url": "https://blog.naver.com/sdco123",
+      "note": "12/23 공식블로그·SNS에 당첨자 발표(전 채널 통합 추첨)"
+    },
+    {
+      "id": "smg_sns",
+      "org": "새만금개발공사",
+      "title": "SNS 만족도 조사 이벤트",
+      "date": "2026-12-23",
+      "prize": "BBQ 황금올리브치킨+콜라 5명 · 컴포즈커피 아메리카노 40명",
+      "method": "공식 공지",
+      "url": "https://blog.naver.com/sdco123",
+      "note": "12/23 공식블로그·SNS에 당첨자 발표(전 채널 통합 추첨)"
     },
     {
       "id": "tongyeong",
