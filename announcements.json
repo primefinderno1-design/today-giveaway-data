@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
-  "updatedAt": "2026-12-11",
-  "count": 34,
+  "updatedAt": "2026-12-12",
+  "count": 35,
   "announcements": [
     {
       "id": "ictr",
@@ -204,6 +204,16 @@
       "method": "공식 공지",
       "url": "https://www.ltikorea.or.kr/kr/board/notice/boardList.do",
       "note": "웹사이트 공지사항에 발표"
+    },
+    {
+      "id": "jeonbuk",
+      "org": "전북특별자치도",
+      "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
+      "date": "2026-12-23",
+      "prize": "투썸플레이스 1만원 상품권 100명",
+      "method": "개별 안내",
+      "url": "https://form.naver.com/response/vKFNt9BtzK",
+      "note": "폼 안내 기준 12/23 내 당첨자 발표·경품 발송"
     },
     {
       "id": "mpva",

@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-11",
-  "count": 36,
+  "updatedAt": "2026-12-12",
+  "count": 37,
   "events": [
     {
       "id": "ekape",
@@ -388,6 +388,22 @@
       ],
       "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
       "sourceUrl": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006"
+    },
+    {
+      "id": "jeonbuk",
+      "org": "전북특별자치도",
+      "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
+      "due": "2026-12-17",
+      "dueTime": "00:00",
+      "announce": "2026-12-23",
+      "prize": "투썸플레이스 1만원 상품권 **100명**",
+      "meta": [
+        "18문항 약 3분",
+        "이름·휴대전화만",
+        "채널 만족도 조사"
+      ],
+      "url": "https://form.naver.com/response/vKFNt9BtzK",
+      "sourceUrl": "https://form.naver.com/response/vKFNt9BtzK"
     },
     {
       "id": "seocho",
