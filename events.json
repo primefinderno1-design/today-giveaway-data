@@ -3,7 +3,7 @@
  "app": "giveaway-finder",
  "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
  "updatedAt": "2026-12-12",
- "count": 69,
+ "count": 71,
  "events": [
   {
    "id": "ekape",
@@ -1066,6 +1066,36 @@
    ],
    "url": "https://www.instagram.com/p/DgtWWJOEtar/",
    "sourceUrl": "https://event.bapdodi.cloud/event/14686"
+  },
+  {
+   "id": "kmi_pr",
+   "org": "한국해양수산개발원(KMI)",
+   "title": "홍보효과 설문조사 이벤트",
+   "due": "2026-12-16",
+   "dueTime": "",
+   "announce": "2026-12-23",
+   "prize": "투썸플레이스 1만원권 **100명**",
+   "meta": [
+    "모아폼 · SNS 채널 먼저 둘러보기",
+    "폼이 <b>AI 대행 응답 금지</b> — 본인 직접 응답 필요"
+   ],
+   "url": "https://answer.moaform.com/answers/Me4BGa",
+   "sourceUrl": "https://event.bapdodi.cloud/event/15319"
+  },
+  {
+   "id": "didimdol",
+   "org": "한국장애인개발원 · 월간 디딤돌",
+   "title": "2026 월간 디딤돌 BEST 콘텐츠 투표",
+   "due": "2026-12-20",
+   "dueTime": "",
+   "announce": "2026-12-24",
+   "prize": "투썸플레이스 케이크 **25명**",
+   "meta": [
+    "뉴스레터 12월호 구독 후 투표 + 구글폼",
+    "응원 메시지 작성 필요"
+   ],
+   "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380727",
+   "sourceUrl": "https://event.bapdodi.cloud/event/15440"
   }
  ]
 }
