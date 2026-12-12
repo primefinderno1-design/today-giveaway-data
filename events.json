@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-12",
-  "count": 79,
+  "updatedAt": "2026-12-13",
+  "count": 85,
   "events": [
     {
       "id": "ekape",
@@ -418,6 +418,22 @@
       "sourceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=400fb39a8524488a83aa2ad32c2672dd"
     },
     {
+      "id": "gb_dev_rent",
+      "org": "경상북도개발공사",
+      "title": "매입임대주택 입주수요조사 설문조사",
+      "due": "2026-12-15",
+      "dueTime": "13:00",
+      "announce": "2026-12-17",
+      "prize": "커피쿠폰 5,000원권 **50명**",
+      "meta": [
+        "약 3분 · 네이버폼",
+        "경북권역 거주자 대상",
+        "희망 지역·주택유형·면적"
+      ],
+      "url": "https://form.naver.com/response/1p58JGpk1nJ",
+      "sourceUrl": "https://form.naver.com/response/1p58JGpk1nJ"
+    },
+    {
       "id": "kcdf_design",
       "org": "한국공예디자인문화진흥원",
       "title": "공공디자인 종합정보시스템 이용자 만족도 조사",
@@ -494,6 +510,22 @@
       ],
       "url": "https://form.naver.com/response/1zoq55zrvGV",
       "sourceUrl": "https://form.naver.com/response/1zoq55zrvGV"
+    },
+    {
+      "id": "itc_goods",
+      "org": "인천교통공사",
+      "title": "ITC 굿즈 공모전 온라인 시민투표",
+      "due": "2026-12-16",
+      "dueTime": "23:59",
+      "announce": "2026-12-21",
+      "prize": "커피 기프티콘 1만원 상당 **50명**",
+      "meta": [
+        "후보작 7개 중 2개 선택",
+        "인스타 링크·QR 설문",
+        "누구나"
+      ],
+      "url": "https://www.instagram.com/p/DgoIpq7GQhD/",
+      "sourceUrl": "https://www.instagram.com/p/DgoIpq7GQhD/"
     },
     {
       "id": "tp_senior",
@@ -710,6 +742,22 @@
       "sourceUrl": "https://event.bapdodi.cloud/event/15510"
     },
     {
+      "id": "ykg_kimchi",
+      "org": "와이케이지 · 김치톡톡",
+      "title": "내게 딱 맞는 김치톡톡 고객 선호도 설문조사",
+      "due": "2026-12-17",
+      "dueTime": "",
+      "announce": "",
+      "prize": "배달의민족 상품권 5,000원권 **100명**",
+      "meta": [
+        "약 3분 · 네이버폼",
+        "네이버 로그인 필요",
+        "발표일 공지 없음"
+      ],
+      "url": "https://form.naver.com/response/4cZ5ybWvvti",
+      "sourceUrl": "https://blog.naver.com/ykg2004/224480141349"
+    },
+    {
       "id": "seocho",
       "org": "서초여성가족플라자 잠원센터",
       "title": "2026년 12월호 서초구 통계 OX 퀴즈",
@@ -739,6 +787,22 @@
       ],
       "url": "https://i.listovey.com/r/YtZu7",
       "sourceUrl": "https://event.bapdodi.cloud/event/14675"
+    },
+    {
+      "id": "yangpyeong_promo",
+      "org": "양평군",
+      "title": "2026년 군정홍보 선호도 및 실태조사",
+      "due": "2026-12-18",
+      "dueTime": "23:30",
+      "announce": "2026-12-23",
+      "prize": "모바일 편의점 상품권 1만원 **200명**",
+      "meta": [
+        "11문항 약 3분",
+        "네이버폼 · 로그인 없음",
+        "군정홍보 콘텐츠를 접해본 누구나"
+      ],
+      "url": "https://form.naver.com/response/AXwqcHBrOdW",
+      "sourceUrl": "https://blog.naver.com/yangpyeong63/224508764846"
     },
     {
       "id": "gap_quiz",
@@ -1034,6 +1098,22 @@
       "sourceUrl": "https://event.bapdodi.cloud/event/14529"
     },
     {
+      "id": "gyeonggi_poll",
+      "org": "경기도",
+      "title": "2026년 경기도 온라인 여론조사 홈페이지 만족도 조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "",
+      "prize": "GS25 모바일상품권 3천원권 **500명**",
+      "meta": [
+        "20문항",
+        "경기도 여론조사 패널(가입) 대상",
+        "설문 후 참여혜택 자동 응모"
+      ],
+      "url": "https://survey.gg.go.kr/app/index.do",
+      "sourceUrl": "https://survey.gg.go.kr/app/index.do"
+    },
+    {
       "id": "mpb_insta",
       "org": "기획예산처",
       "title": "인스타그램 팔로우 이벤트 (2027년 예산 기대 댓글)",
@@ -1091,6 +1171,22 @@
       ],
       "url": "https://form.naver.com/response/DHOpz862wgG",
       "sourceUrl": "https://event.bapdodi.cloud/event/14979"
+    },
+    {
+      "id": "incheon_air_esg",
+      "org": "인천국제공항공사",
+      "title": "인천공항 ESG경영 아이디어 국민제안",
+      "due": "2026-12-23",
+      "dueTime": "",
+      "announce": "",
+      "prize": "1만원 상당 기프티콘 **300명** · 우수 3만원",
+      "meta": [
+        "ESG 아이디어 자유 제안",
+        "인스타 프로필 링크·QR",
+        "누구나"
+      ],
+      "url": "https://www.instagram.com/p/Dgg51Yykxnn/",
+      "sourceUrl": "https://www.instagram.com/p/Dgg51Yykxnn/"
     },
     {
       "id": "incheon_design",
