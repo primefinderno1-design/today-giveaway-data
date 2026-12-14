@@ -3,6 +3,287 @@
  "app": "spot-diff",
  "title": "틀린그림찾기 · 원격 스테이지",
  "updatedAt": "2026-12-14",
- "count": 0,
- "stages": []
+ "count": 8,
+ "stages": [
+  {
+   "key": "kitchen",
+   "name": "화이트 주방",
+   "level": "보통",
+   "order": 9,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d9a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d9b.jpg",
+   "spots": [
+    {
+     "x": 201.8,
+     "y": 126.6,
+     "r": 11.0
+    },
+    {
+     "x": 299.0,
+     "y": 109.9,
+     "r": 11.0
+    },
+    {
+     "x": 175.1,
+     "y": 168.8,
+     "r": 12.0
+    },
+    {
+     "x": 259.1,
+     "y": 153.6,
+     "r": 10.0
+    },
+    {
+     "x": 95.8,
+     "y": 80.6,
+     "r": 11.0
+    }
+   ]
+  },
+  {
+   "key": "desk",
+   "name": "햇살 책상",
+   "level": "보통",
+   "order": 10,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d10a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d10b.jpg",
+   "spots": [
+    {
+     "x": 200.2,
+     "y": 180.3,
+     "r": 11.0
+    },
+    {
+     "x": 58.9,
+     "y": 58.9,
+     "r": 9.0
+    },
+    {
+     "x": 268.3,
+     "y": 127.4,
+     "r": 11.0
+    },
+    {
+     "x": 44.4,
+     "y": 119.0,
+     "r": 11.0
+    },
+    {
+     "x": 302.0,
+     "y": 139.1,
+     "r": 10.0
+    }
+   ]
+  },
+  {
+   "key": "flowershop",
+   "name": "꽃집 카운터",
+   "level": "보통",
+   "order": 11,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d11a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d11b.jpg",
+   "spots": [
+    {
+     "x": 67.0,
+     "y": 71.8,
+     "r": 9.0
+    },
+    {
+     "x": 134.4,
+     "y": 75.4,
+     "r": 9.0
+    },
+    {
+     "x": 131.8,
+     "y": 165.9,
+     "r": 11.0
+    },
+    {
+     "x": 210.2,
+     "y": 165.7,
+     "r": 10.0
+    },
+    {
+     "x": 18.6,
+     "y": 139.1,
+     "r": 12.0
+    }
+   ]
+  },
+  {
+   "key": "icecream",
+   "name": "아이스크림 가게",
+   "level": "보통",
+   "order": 12,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d12a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d12b.jpg",
+   "spots": [
+    {
+     "x": 104.9,
+     "y": 36.3,
+     "r": 10.0
+    },
+    {
+     "x": 243.1,
+     "y": 129.0,
+     "r": 11.0
+    },
+    {
+     "x": 221.9,
+     "y": 161.3,
+     "r": 12.0
+    },
+    {
+     "x": 133.2,
+     "y": 141.1,
+     "r": 12.0
+    },
+    {
+     "x": 259.3,
+     "y": 91.7,
+     "r": 9.0
+    }
+   ]
+  },
+  {
+   "key": "bookstore",
+   "name": "동네 서점",
+   "level": "어려움",
+   "order": 13,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d13a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d13b.jpg",
+   "spots": [
+    {
+     "x": 118.8,
+     "y": 68.5,
+     "r": 9.0
+    },
+    {
+     "x": 169.5,
+     "y": 165.7,
+     "r": 12.0
+    },
+    {
+     "x": 264.3,
+     "y": 125.0,
+     "r": 9.0
+    },
+    {
+     "x": 148.7,
+     "y": 69.0,
+     "r": 10.0
+    },
+    {
+     "x": 31.9,
+     "y": 32.3,
+     "r": 11.0
+    }
+   ]
+  },
+  {
+   "key": "bathroom",
+   "name": "화이트 욕실",
+   "level": "어려움",
+   "order": 14,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d14a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d14b.jpg",
+   "spots": [
+    {
+     "x": 149.7,
+     "y": 78.6,
+     "r": 10.0
+    },
+    {
+     "x": 54.3,
+     "y": 98.8,
+     "r": 10.0
+    },
+    {
+     "x": 172.3,
+     "y": 127.0,
+     "r": 11.0
+    },
+    {
+     "x": 213.1,
+     "y": 130.6,
+     "r": 10.0
+    },
+    {
+     "x": 267.1,
+     "y": 114.1,
+     "r": 11.0
+    }
+   ]
+  },
+  {
+   "key": "kidsroom",
+   "name": "아이 방",
+   "level": "어려움",
+   "order": 15,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d15a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d15b.jpg",
+   "spots": [
+    {
+     "x": 63.8,
+     "y": 53.6,
+     "r": 9.0
+    },
+    {
+     "x": 71.8,
+     "y": 22.6,
+     "r": 10.0
+    },
+    {
+     "x": 201.8,
+     "y": 84.7,
+     "r": 11.0
+    },
+    {
+     "x": 286.5,
+     "y": 80.6,
+     "r": 11.0
+    },
+    {
+     "x": 114.2,
+     "y": 151.6,
+     "r": 9.0
+    }
+   ]
+  },
+  {
+   "key": "fruitmarket",
+   "name": "과일 마켓",
+   "level": "어려움",
+   "order": 16,
+   "a": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d16a.jpg",
+   "b": "https://primefinderno1-design.github.io/today-giveaway-data/spot-diff/art/d16b.jpg",
+   "spots": [
+    {
+     "x": 70.6,
+     "y": 94.4,
+     "r": 10.0
+    },
+    {
+     "x": 198.7,
+     "y": 127.0,
+     "r": 10.0
+    },
+    {
+     "x": 264.3,
+     "y": 81.7,
+     "r": 11.0
+    },
+    {
+     "x": 211.9,
+     "y": 84.7,
+     "r": 11.0
+    },
+    {
+     "x": 141.2,
+     "y": 87.1,
+     "r": 10.0
+    }
+   ]
+  }
+ ]
 }
