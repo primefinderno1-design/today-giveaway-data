@@ -2,8 +2,8 @@
  "schema": 1,
  "app": "giveaway-finder",
  "title": "오늘뭐뿌려? · 당첨자 발표 일정",
- "updatedAt": "2026-12-12",
- "count": 37,
+ "updatedAt": "2026-12-15",
+ "count": 38,
  "announcements": [
   {
    "id": "ictr",
@@ -53,7 +53,8 @@
    "prize": "모바일 온누리상품권 5천원 100명",
    "method": "공식 공지",
    "url": "https://pf.kakao.com/_ycvld/posts",
-   "note": "12/11 예정 → 12/12 현재 미게시 · 카카오톡채널·블로그 확인 중"
+   "url": "https://blog.naver.com/gwangsan242/224516706995",
+   "note": "발표됨 · 12/15 10:22 카카오톡채널·블로그에 당첨자 100명(이름·휴대폰 뒷자리) 게시(예정일 12/11보다 늦게 게시)"
   },
   {
    "id": "kofice",
@@ -63,7 +64,7 @@
    "prize": "투썸 아메리카노 30명",
    "method": "개별 안내",
    "url": "https://www.kofice.or.kr/www/bbs/list.do?scBbsMngSn=1&mnucd=102",
-   "note": "개별 문자 안내 · 12/12 현재 당첨자 공지 없음(아카이브 게시판 확인)"
+   "note": "개별 문자 안내 · 12/15 오전까지 아카이브 게시판(board_id=407)에 당첨자 공지 없음"
   },
   {
    "id": "drought",
@@ -76,6 +77,16 @@
    "note": "공지사항에 당첨자 발표"
   },
   {
+   "id": "cnc",
+   "org": "충남문화관광재단 · 충남문화포털",
+   "title": "2026 충남문화포털 이용자 만족도 조사",
+   "date": "2026-12-15",
+   "prize": "투썸플레이스 아메리카노(R) 모바일 쿠폰 460명",
+   "method": "공식 공지",
+   "url": "https://cnc.cacf.or.kr/main/html/sub04/0406.html?mode=V&no=c12e2428191ccec35bf2520d7e90b29e",
+   "note": "발표됨 · 12/15 포털 공지사항에 당첨자 460명(이름·휴대폰 뒷자리) 게시 · 경품은 응모 시 번호로 MMS 발송 완료"
+  },
+  {
    "id": "c24",
    "org": "공정거래위원회 · 소비자24",
    "title": "2026년 소비자24 만족도 조사",
@@ -83,7 +94,8 @@
    "prize": "투썸플레이스 커피 쿠폰 100명",
    "method": "공식 공지",
    "url": "https://www.consumer.go.kr/user/bbs/consumer/1/117/bbsDataList.do",
-   "note": "공지사항에 당첨자 발표 게시"
+   "url": "https://www.consumer.go.kr/user/bbs/consumer/1/117/bbsDataView/5452.do",
+   "note": "발표됨 · 12/15 공지사항에 당첨자 100명(이름·휴대폰 뒷자리) 게시"
   },
   {
    "id": "gs_sns",
@@ -93,7 +105,7 @@
    "prize": "배달앱 모바일쿠폰 1만원 100명",
    "method": "공식 공지",
    "url": "https://pf.kakao.com/_ycvld/posts",
-   "note": "광산구 카카오톡채널·블로그 게시"
+   "note": "12/15 오전 11:25까지 미게시 · 카카오톡채널·블로그에 결과발표 새 글 확인 중"
   },
   {
    "id": "ktour",
@@ -103,7 +115,7 @@
    "prize": "네이버페이 1만원 30명·아이스 아메리카노 1,270명",
    "method": "개별 안내",
    "url": "",
-   "note": "당첨자에게 개별 문자 발송"
+   "note": "12/15 당첨자에게 개별 문자 발송"
   },
   {
    "id": "opm",
@@ -113,7 +125,7 @@
    "prize": "네이버페이 1만원 550명",
    "method": "개별 안내",
    "url": "",
-   "note": "응모할 때 남긴 연락처로 안내"
+   "note": "12/15 개별 안내 · 공지사항에 당첨 공지 없음(최신 12/7)"
   },
   {
    "id": "kdca",
