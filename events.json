@@ -2,71 +2,9 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-15",
-  "count": 72,
+  "updatedAt": "2026-12-16",
+  "count": 78,
   "events": [
-    {
-      "id": "gb_dev_rent",
-      "org": "경상북도개발공사",
-      "title": "매입임대주택 입주수요조사 설문조사",
-      "due": "2026-12-15",
-      "dueTime": "13:00",
-      "announce": "2026-12-17",
-      "prize": "커피쿠폰 5,000원권 **50명**",
-      "meta": [
-        "약 3분 · 네이버폼",
-        "경북권역 거주자 대상",
-        "희망 지역·주택유형·면적"
-      ],
-      "url": "https://form.naver.com/response/1p58JGpk1nJ",
-      "sourceUrl": "https://form.naver.com/response/1p58JGpk1nJ"
-    },
-    {
-      "id": "kcdf_design",
-      "org": "한국공예디자인문화진흥원",
-      "title": "공공디자인 종합정보시스템 이용자 만족도 조사",
-      "due": "2026-12-15",
-      "dueTime": "",
-      "announce": "2026-12-21",
-      "prize": "투썸플레이스 아메리카노 **50명**",
-      "meta": [
-        "약 10분",
-        "구글폼",
-        "이름·휴대전화(선택)"
-      ],
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
-      "sourceUrl": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?brdType=R&thisPage=1&bbIdx=1357&searchField=&searchText="
-    },
-    {
-      "id": "koddi_chatcody",
-      "org": "한국장애인개발원·보건복지부",
-      "title": "대국민 장애인복지서비스제도 인지조사·챗코디 이용만족도 조사",
-      "due": "2026-12-15",
-      "dueTime": "23:30",
-      "announce": "",
-      "prize": "CU 모바일상품권 5,000원 **200명**",
-      "meta": [
-        "약 8분",
-        "네이버폼(로그인 없이 참여)",
-        "퀴즈 2~8번 정답자 우선 추첨"
-      ],
-      "url": "https://form.naver.com/response/BSVsqyqZKSG",
-      "sourceUrl": "https://form.naver.com/response/BSVsqyqZKSG"
-    },
-    {
-      "id": "seoul_lib",
-      "org": "서울도서관",
-      "title": "SNS 만족도 설문조사",
-      "due": "2026-12-15",
-      "dueTime": "",
-      "announce": "",
-      "prize": "편의점 상품권 5,000원권 **130명**",
-      "meta": [
-        "인스타그램 게시물에서 참여"
-      ],
-      "url": "https://www.instagram.com/p/DgtWWJOEtar/",
-      "sourceUrl": "https://event.bapdodi.cloud/event/14686"
-    },
     {
       "id": "nong_eob",
       "org": "농어업·농어촌특별위원회",
@@ -441,6 +379,22 @@
       "sourceUrl": "https://event.bapdodi.cloud/event/14675"
     },
     {
+      "id": "kogl_2027",
+      "org": "공공누리 · 한국문화정보원",
+      "title": "2027 공공누리 SNS 기대평 이벤트",
+      "due": "2026-12-18",
+      "dueTime": "24:00",
+      "announce": "2026-12-22",
+      "prize": "이디야 커피 아이스아메리카노 쿠폰 **100명**",
+      "meta": [
+        "약 3분 · 네이버폼",
+        "네이버 로그인 필요",
+        "발표 12/22"
+      ],
+      "url": "https://form.naver.com/response/DlenPM4Kr9i",
+      "sourceUrl": "https://blog.naver.com/kogl1/224516677342"
+    },
+    {
       "id": "uijeongbu",
       "org": "의정부시",
       "title": "만족도조사 이벤트 (유튜브 댓글 + 설문)",
@@ -471,6 +425,22 @@
       ],
       "url": "https://form.naver.com/response/AXwqcHBrOdW",
       "sourceUrl": "https://blog.naver.com/yangpyeong63/224508764846"
+    },
+    {
+      "id": "ggc_home",
+      "org": "경기도의회",
+      "title": "누리집 홈페이지 만족도 설문조사",
+      "due": "2026-12-18",
+      "dueTime": "23:59",
+      "announce": "2026-12-30",
+      "prize": "커피 기프티콘 **100명**",
+      "meta": [
+        "약 5~6분 · 네이버폼",
+        "로그인 없음 · 23문항",
+        "발표 12/30 · 누리집 공지"
+      ],
+      "url": "https://form.naver.com/response/JW5aCRYrKp9",
+      "sourceUrl": "https://www.ggc.go.kr/"
     },
     {
       "id": "gap_quiz",
@@ -655,6 +625,22 @@
       ],
       "url": "https://form.bodacompany.co.kr/f/xsHzD0ybF3o",
       "sourceUrl": "https://event.bapdodi.cloud/event/14852"
+    },
+    {
+      "id": "incheon_home",
+      "org": "인천광역시",
+      "title": "누리집(웹사이트) 이용 현황 조사",
+      "due": "2026-12-20",
+      "dueTime": "24:00",
+      "announce": "2026-12-23",
+      "prize": "커피쿠폰 1만원 상당 **100명**",
+      "meta": [
+        "약 5분",
+        "인천시 홈페이지 로그인 필요",
+        "발표 12/23 개별 통보"
+      ],
+      "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304",
+      "sourceUrl": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304"
     },
     {
       "id": "kjobworld",
@@ -876,6 +862,22 @@
       "sourceUrl": "https://event.bapdodi.cloud/event/"
     },
     {
+      "id": "ggaf_10",
+      "org": "경기도농수산진흥원",
+      "title": "2026 10대 사업 설문조사 이벤트",
+      "due": "2026-12-21",
+      "dueTime": "24:00",
+      "announce": "2026-12-23",
+      "prize": "메가MGC커피 아메리카노 **50명**",
+      "meta": [
+        "약 5~6분 · 누구나",
+        "인스타그램 게시물 QR·설문 링크",
+        "발표 12/23"
+      ],
+      "url": "https://www.instagram.com/p/Dg9PvEdgT1Y/",
+      "sourceUrl": "https://www.instagram.com/p/Dg9PvEdgT1Y/"
+    },
+    {
       "id": "mediastat",
       "org": "방송통계포털",
       "title": "방송통계 OX 퀴즈 이벤트 (12월)",
@@ -889,6 +891,22 @@
       ],
       "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
       "sourceUrl": "https://event.bapdodi.cloud/event/14496"
+    },
+    {
+      "id": "mogef_catch",
+      "org": "성평등가족부",
+      "title": "캐치 평등 마인드 그림 퀴즈 (가족친화인증)",
+      "due": "2026-12-21",
+      "dueTime": "24:00",
+      "announce": "2026-12-24",
+      "prize": "커피 기프티콘 **20명**",
+      "meta": [
+        "페이스북 팔로우 + 정답 댓글",
+        "정답은 ‘가족친화인증’",
+        "발표 12/24"
+      ],
+      "url": "https://blog.naver.com/mogefkorea/224516615415",
+      "sourceUrl": "https://blog.naver.com/mogefkorea/224516615415"
     },
     {
       "id": "namwon_ic",
@@ -999,6 +1017,22 @@
       "sourceUrl": "https://event.bapdodi.cloud/event/15437"
     },
     {
+      "id": "mpb_mvp",
+      "org": "기획예산처",
+      "title": "2026년 정책 MVP 국민투표",
+      "due": "2026-12-24",
+      "dueTime": "24:00",
+      "announce": "2026-12-30",
+      "prize": "2만원 상당 커피 기프티콘 **100명**",
+      "meta": [
+        "정책 3개 투표 · 약 2분",
+        "로그인 없음 · 이름·연락처",
+        "발표 12/30~31 문자"
+      ],
+      "url": "https://mpb.opentest.kr/",
+      "sourceUrl": "https://blog.naver.com/mpb_korea/224517117188"
+    },
+    {
       "id": "sudogwon_air",
       "org": "수도권대기환경청",
       "title": "보다 BODA 영상 시청 퀴즈 이벤트",
@@ -1012,6 +1046,38 @@
       ],
       "url": "https://forms.gle/PpWs1UhycKjiQoBu8",
       "sourceUrl": "https://event.bapdodi.cloud/event/15613"
+    },
+    {
+      "id": "kdhc_quiz",
+      "org": "한국지역난방공사",
+      "title": "따소미 2026 결산 퀴즈 이벤트",
+      "due": "2026-12-25",
+      "dueTime": "24:00",
+      "announce": "2026-12-29",
+      "prize": "신세계상품권 10만원 **1명** · 투썸 스초생 프레지에 **24명**",
+      "meta": [
+        "인스타·페북 팔로우 + 퀴즈 댓글",
+        "팔로우·댓글 인증샷 구글폼",
+        "발표 12/29"
+      ],
+      "url": "https://www.instagram.com/p/Dg850LEj1e9/",
+      "sourceUrl": "https://www.instagram.com/p/Dg850LEj1e9/"
+    },
+    {
+      "id": "nps_wz_ox",
+      "org": "국민연금공단",
+      "title": "웹진 「내 곁에 국민연금」 하반기호 OX 퀴즈",
+      "due": "2026-12-25",
+      "dueTime": "23:30",
+      "announce": "2026-12-31",
+      "prize": "편의점 기프티콘 1만원 **15명**",
+      "meta": [
+        "OX 3문제 · 약 3분",
+        "로그인 없음 · 네이버폼",
+        "발표 12/31 17:00"
+      ],
+      "url": "https://form.naver.com/response/GPydxAZDVPH",
+      "sourceUrl": "https://www.npswebzine.kr/html/vol206/event-03.php"
     },
     {
       "id": "donghak",
@@ -1028,6 +1094,22 @@
       ],
       "url": "https://www.cdpr.go.kr/main/?menu=346&mode=write&no=23",
       "sourceUrl": "https://www.cdpr.go.kr/main/?menu=346"
+    },
+    {
+      "id": "bisit_gw",
+      "org": "강원관광 · 비짓강원",
+      "title": "2026 SNS 만족도 설문조사",
+      "due": "2026-12-27",
+      "dueTime": "24:00",
+      "announce": "2026-12-30",
+      "prize": "투썸플레이스 아메리카노 **20명**",
+      "meta": [
+        "약 5분 · 네이버폼",
+        "로그인 없음",
+        "발표 12/30"
+      ],
+      "url": "https://form.naver.com/response/12Gs1ftPefJ",
+      "sourceUrl": "https://blog.naver.com/gogw1234/224515887054"
     },
     {
       "id": "nia_datap",
@@ -1071,6 +1153,22 @@
       ],
       "url": "https://forms.gle/ce5M8gvWyJwiTbZH6",
       "sourceUrl": "https://event.bapdodi.cloud/event/15557"
+    },
+    {
+      "id": "nat_forest",
+      "org": "국립자연휴양림관리소",
+      "title": "올해의 연말 퀴즈 (12월 온라인 이벤트)",
+      "due": "2026-12-28",
+      "dueTime": "24:00",
+      "announce": "2027-01-04",
+      "prize": "휴양이 손수건 + 커피 기프티콘 (인원 미공지)",
+      "meta": [
+        "객관식 3문제 정답 댓글",
+        "좋아요·팔로우하면 확률 UP",
+        "발표 2027-01-04 개별 연락"
+      ],
+      "url": "https://blog.naver.com/huyangforyou/224515539142",
+      "sourceUrl": "https://blog.naver.com/huyangforyou/224515539142"
     },
     {
       "id": "asan_poll",
