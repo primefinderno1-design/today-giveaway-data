@@ -2,208 +2,24 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "count": 78,
   "events": [
     {
-      "id": "nong_eob",
-      "org": "농어업·농어촌특별위원회",
-      "title": "2026 SNS 활동 만족도 조사",
-      "due": "2026-12-16",
+      "id": "jeju_sns",
+      "org": "제주시",
+      "title": "제주시 공식 SNS 구독 이벤트",
+      "due": "2026-12-17",
       "dueTime": "",
-      "announce": "2026-12-17",
-      "prize": "커피 기프티콘 1만원 **50명**",
+      "announce": "2026-12-18",
+      "prize": "쿠팡이츠 3만원 모바일 상품권 **50명**",
       "meta": [
-        "약 3분",
-        "채널별 이용 경험 문항",
-        "이름·휴대전화"
+        "약 3분 · 구글폼",
+        "유튜브 구독 + 인스타그램 팔로우",
+        "두 채널 화면 캡처 첨부 필수"
       ],
-      "url": "https://forms.gle/PnEG989TZzKUqKRo6",
-      "sourceUrl": "https://event.bapdodi.cloud/event/14376"
-    },
-    {
-      "id": "bpa10",
-      "org": "부산항만공사",
-      "title": "2026년 부산항 10대 성과 온라인 투표",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "2026-12-21",
-      "prize": "커피 기프티콘 **100명**",
-      "meta": [
-        "15개 후보 중 3개 선택",
-        "약 2분 · 휴대전화만",
-        "12/21 추첨·개별 발송"
-      ],
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
-      "sourceUrl": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000027&dataSid=37204&menuCd=DOM_000000105001001000"
-    },
-    {
-      "id": "gyeyang",
-      "org": "인천광역시 계양구",
-      "title": "함께 만드는 계양 관광 설문 이벤트",
-      "due": "2026-12-16",
-      "dueTime": "23:30",
-      "announce": "2026-12-21",
-      "prize": "네이버페이 1만원 **100명** + 투썸 아메리카노 **200명**",
-      "meta": [
-        "8쪽 약 10분",
-        "이름·휴대전화·연령대·거주지",
-        "관광 퀴즈 6문제"
-      ],
-      "url": "https://form.naver.com/response/1zoq55zrvGV",
-      "sourceUrl": "https://form.naver.com/response/1zoq55zrvGV"
-    },
-    {
-      "id": "itc_goods",
-      "org": "인천교통공사",
-      "title": "ITC 굿즈 공모전 온라인 시민투표",
-      "due": "2026-12-16",
-      "dueTime": "23:59",
-      "announce": "2026-12-21",
-      "prize": "커피 기프티콘 1만원 상당 **50명**",
-      "meta": [
-        "후보작 7개 중 2개 선택",
-        "인스타 링크·QR 설문",
-        "누구나"
-      ],
-      "url": "https://www.instagram.com/p/DgoIpq7GQhD/",
-      "sourceUrl": "https://www.instagram.com/p/DgoIpq7GQhD/"
-    },
-    {
-      "id": "tp_senior",
-      "org": "사립학교교직원연금공단",
-      "title": "2026년도 홍보성과측정 종합 설문조사",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "2026-12-22",
-      "prize": "투썸플레이스 아이스 아메리카노 **300명**",
-      "meta": [
-        "약 5분",
-        "국민 누구나",
-        "구글폼"
-      ],
-      "url": "https://forms.gle/q7399PDVAKc5PD7v6",
-      "sourceUrl": "https://blog.naver.com/tp_hongbo/224510922103"
-    },
-    {
-      "id": "kmi_pr",
-      "org": "한국해양수산개발원(KMI)",
-      "title": "홍보효과 설문조사 이벤트",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "2026-12-23",
-      "prize": "투썸플레이스 1만원권 **100명**",
-      "meta": [
-        "모아폼 · SNS 채널 먼저 둘러보기",
-        "폼이 'AI 대행 응답 금지' 문구 포함 — 본인 직접 응답 필요"
-      ],
-      "url": "https://answer.moaform.com/answers/Me4BGa",
-      "sourceUrl": "https://event.bapdodi.cloud/event/15319"
-    },
-    {
-      "id": "cb_council",
-      "org": "충청북도의회",
-      "title": "고마움을 전하는 연말 우체통 이벤트",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "",
-      "prize": "커피 쿠폰 **50명**",
-      "meta": [
-        "네이버 로그인 필요"
-      ],
-      "url": "https://form.naver.com/response/22k6TgGYdoI",
-      "sourceUrl": "https://event.bapdodi.cloud/event/15198"
-    },
-    {
-      "id": "daegu_snail",
-      "org": "대구시마을공동체만들기지원센터",
-      "title": "웹진 「달팽이」 95호 독자퀴즈 이벤트",
-      "due": "2026-12-16",
-      "dueTime": "24:00",
-      "announce": "",
-      "prize": "쿠폰 **15명**",
-      "meta": [
-        "네이버 블로그 댓글로 정답",
-        "네이버 로그인 필요",
-        "발표 공지 없음"
-      ],
-      "url": "https://blog.naver.com/rak2356/224512092507",
-      "sourceUrl": "https://blog.naver.com/rak2356/224512092507"
-    },
-    {
-      "id": "daejeon_water",
-      "org": "대전광역시",
-      "title": "수돗물 ‘It’s 水’ 만족도 조사 이벤트",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "",
-      "prize": "커피 기프티콘 5천원권 **300명**",
-      "meta": [
-        "인스타그램 게시물에서 참여"
-      ],
-      "url": "https://www.instagram.com/p/DgokHVJkV2B/",
-      "sourceUrl": "https://event.bapdodi.cloud/event/15039"
-    },
-    {
-      "id": "gs_music",
-      "org": "광주 광산구",
-      "title": "제4회 광산뮤직ON페스티벌 시민의견수렴",
-      "due": "2026-12-16",
-      "dueTime": "24:00",
-      "announce": "",
-      "prize": "모바일 커피 쿠폰 1만원 상당 **150명**",
-      "meta": [
-        "26문항 약 8분",
-        "이름·휴대전화",
-        "참여 경험 없어도 응답"
-      ],
-      "url": "https://form.naver.com/response/EP3khT2pyL2",
-      "sourceUrl": "https://pf.kakao.com/_ycvld/posts"
-    },
-    {
-      "id": "kiet_home",
-      "org": "산업연구원",
-      "title": "2026 홈페이지 제2차 만족도 조사",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "",
-      "prize": "음료권 모바일쿠폰 **50명**",
-      "meta": [
-        "구글폼 · 약 3분",
-        "10개 문항 · 중복은 최초 응답만 인정"
-      ],
-      "url": "https://forms.gle/ioqEZmpGQUBR3Z7f8",
-      "sourceUrl": "https://event.bapdodi.cloud/event/15318"
-    },
-    {
-      "id": "kocef_quiz",
-      "org": "한국도자재단",
-      "title": "2026 경기도자페어 토야 O/X 퀴즈",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "",
-      "prize": "추첨 **16명** (경품은 공지 확인)",
-      "meta": [
-        "네이버 로그인 필요"
-      ],
-      "url": "https://form.naver.com/response/DetnESDTG2X",
-      "sourceUrl": "https://event.bapdodi.cloud/event/14844"
-    },
-    {
-      "id": "mois",
-      "org": "행정안전부",
-      "title": "착한가격업소·홈페이지 이용자 만족도 조사",
-      "due": "2026-12-16",
-      "dueTime": "",
-      "announce": "",
-      "prize": "아이스크림 1만원 **3명** + 편의점 5천원 **100명**",
-      "meta": [
-        "약 5분",
-        "이름·연령대·휴대전화",
-        "발표는 착한가격업소 누리집 공지"
-      ],
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
-      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform"
+      "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
+      "sourceUrl": "https://forms.gle/2SkwRvRa6yZtLYPQA"
     },
     {
       "id": "kmrb",
@@ -238,6 +54,22 @@
       "sourceUrl": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=bd186dab-4aeb-422c-854b-fbc090b9d2df"
     },
     {
+      "id": "paju_sns",
+      "org": "파주시",
+      "title": "2026 파주시 SNS 만족도 조사 이벤트",
+      "due": "2026-12-17",
+      "dueTime": "23:59",
+      "announce": "2026-12-22",
+      "prize": "다이소 모바일 1만원 + 파랑이 굿즈 **70명**",
+      "meta": [
+        "약 6분 · 네이버폼",
+        "공식 SNS 1개 팔로우 후 설문",
+        "지역 제한 없음"
+      ],
+      "url": "https://event.bapdodi.cloud/event/15192",
+      "sourceUrl": "https://event.bapdodi.cloud/event/15192"
+    },
+    {
       "id": "jeonbuk",
       "org": "전북특별자치도",
       "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
@@ -252,6 +84,22 @@
       ],
       "url": "https://form.naver.com/response/vKFNt9BtzK",
       "sourceUrl": "https://form.naver.com/response/vKFNt9BtzK"
+    },
+    {
+      "id": "tt_vote",
+      "org": "조세심판원",
+      "title": "2026년 우수심판례 대국민 투표",
+      "due": "2026-12-17",
+      "dueTime": "23:59",
+      "announce": "2026-12-24",
+      "prize": "상품권 50만원 1명·교보문고 5만원권 10명·네이버페이 1만원 100명",
+      "meta": [
+        "약 2분 · 네이버폼",
+        "심판례 2건 선택 + 이유 작성",
+        "선정 이유 100자 이상이면 상위 경품 추첨"
+      ],
+      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "sourceUrl": "https://www.tt.go.kr/mUser/community/noticeView.do?board_idx=new&board_num=19125&ref_c=124"
     },
     {
       "id": "acrc",
@@ -332,6 +180,22 @@
       "sourceUrl": "https://blog.naver.com/ykg2004/224480141349"
     },
     {
+      "id": "cheongnyeon",
+      "org": "중앙사회서비스원 · 청년미래센터",
+      "title": "청년미래센터 BI·캐릭터 선호도 조사",
+      "due": "2026-12-18",
+      "dueTime": "11:30",
+      "announce": "2026-12-18",
+      "prize": "커피 쿠폰 1만원 **500명** · 경품(최대 20만원 상당) 3명",
+      "meta": [
+        "약 3분 · 네이버폼",
+        "만 14세 이상 · 1인 1회",
+        "네이버 로그인 필요"
+      ],
+      "url": "https://form.naver.com/response/HGQqXKsPLip",
+      "sourceUrl": "https://form.naver.com/response/HGQqXKsPLip"
+    },
+    {
       "id": "seocho",
       "org": "서초여성가족플라자 잠원센터",
       "title": "2026년 12월호 서초구 통계 OX 퀴즈",
@@ -362,6 +226,22 @@
       ],
       "url": "https://form.naver.com/response/GBYgnFB5Gql",
       "sourceUrl": "https://form.naver.com/response/GBYgnFB5Gql"
+    },
+    {
+      "id": "cbitv",
+      "org": "충북인터넷방송(CBITV)",
+      "title": "2026년 충북인터넷방송 만족도 설문",
+      "due": "2026-12-18",
+      "dueTime": "",
+      "announce": "2026-12-22",
+      "prize": "모바일 상품권 1만원 **200명**",
+      "meta": [
+        "21문항 · 약 2분",
+        "시청자 누구나 (지역 제한 없음)",
+        "이름·휴대전화만 입력"
+      ],
+      "url": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32",
+      "sourceUrl": "https://itv.chungbuk.go.kr/www/addQestnarRspnsWebView.do?key=15&qestnarGroupNo=2&qestnarNo=32"
     },
     {
       "id": "haenam_council",
@@ -455,6 +335,22 @@
       ],
       "url": "https://form.naver.com/response/L7ZbirnEYd3",
       "sourceUrl": "https://event.bapdodi.cloud/event/14781"
+    },
+    {
+      "id": "hanam_news",
+      "org": "하남시",
+      "title": "2026년 하남시 올해의 시정 뉴스 시민 투표",
+      "due": "2026-12-18",
+      "dueTime": "",
+      "announce": "",
+      "prize": "스타벅스 1만원권 **100명**",
+      "meta": [
+        "약 2분 · 인스타그램",
+        "인스타·유튜브·시정소식지 중 1개 구독 후 투표·인증",
+        "후보 뉴스는 하남시 블로그 참고"
+      ],
+      "url": "https://www.instagram.com/p/Dg6LNZMhl8e/",
+      "sourceUrl": "https://event.bapdodi.cloud/event/18347"
     },
     {
       "id": "kict_quiz",
@@ -643,6 +539,22 @@
       "sourceUrl": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304"
     },
     {
+      "id": "kcycle_pr",
+      "org": "국민체육진흥공단 · 경륜경정",
+      "title": "2026년 2차 건전홍보 콘텐츠 개선 설문조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-23",
+      "prize": "올리브영 모바일 상품권 3만원 **40명**",
+      "meta": [
+        "약 3분 · 네이버폼",
+        "포스터 QR코드로 접속",
+        "네이버 로그인 필요"
+      ],
+      "url": "https://www.kcycle.or.kr/customerplaza/event/info/10833",
+      "sourceUrl": "https://www.kcycle.or.kr/customerplaza/event/info/10833"
+    },
+    {
       "id": "kjobworld",
       "org": "한국잡월드",
       "title": "2026년 누리집 이용 만족도 조사",
@@ -802,6 +714,38 @@
       "sourceUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=7f58658c39eb471b959a082bfeea2aa5"
     },
     {
+      "id": "jidang",
+      "org": "대통령직속 지방시대위원회",
+      "title": "우리 지역, 어떤 미래를 꿈꾸나요? 국민 의견 수렴 설문",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-28",
+      "prize": "우수상 30만원 1명·10만원 3명·5만원 6명 + 네이버페이 5,000원 10명",
+      "meta": [
+        "약 5분 · 구글폼",
+        "로그인 없음",
+        "자유 의견 3문항 (우수 응답 선정)"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform"
+    },
+    {
+      "id": "inmun_net",
+      "org": "한국문화예술교육진흥원 · 인문360",
+      "title": "인문네트워크 사용자 편의성 만족도 조사",
+      "due": "2026-12-20",
+      "dueTime": "",
+      "announce": "2026-12-30",
+      "prize": "커피 쿠폰 5,000원 상당 **25명**",
+      "meta": [
+        "약 10분 · 네이버폼",
+        "만 14세 이상 · 1인 1회",
+        "발표 12/30 개별 안내"
+      ],
+      "url": "https://form.naver.com/response/FZMiiZpMAaY",
+      "sourceUrl": "https://inmun360.culture.go.kr/b2bc/com/net/comNetNoticeDetail/312?menuCd=NS_NET_NOTICE"
+    },
+    {
       "id": "seoulmetro",
       "org": "서울교통공사",
       "title": "교통약자 배려문화·임산부 배려석 설문조사",
@@ -925,6 +869,22 @@
       "sourceUrl": "https://pf.kakao.com/_xeIwGxj"
     },
     {
+      "id": "gg_hot4",
+      "org": "경기도 · 나의 경기도 핫",
+      "title": "연말 초성 퀴즈 4주차 (제5차 국가철도망 구축계획)",
+      "due": "2026-12-21",
+      "dueTime": "23:30",
+      "announce": "2026-12-30",
+      "prize": "네이버페이 포인트 5,000원 **50명**",
+      "meta": [
+        "약 1분 · 네이버폼",
+        "정답 입력 + 휴대전화",
+        "구독자는 당첨 확률 UP"
+      ],
+      "url": "https://form.naver.com/response/Ls7MXaHMEvA",
+      "sourceUrl": "https://www.gg.go.kr/myggd_hot/user/event26.do/"
+    },
+    {
       "id": "mpva",
       "org": "국가보훈부 · 보훈문화 종합 포털",
       "title": "12월 보훈문화 종합 포털 퀴즈",
@@ -939,6 +899,22 @@
       ],
       "url": "https://form.naver.com/response/CkfCVXOWgEk",
       "sourceUrl": "https://culture.mpva.go.kr/actv/cult/198"
+    },
+    {
+      "id": "kncap_ev5",
+      "org": "한국자동차안전평가연구원(KNCAP)",
+      "title": "2027 기아 EV5 자동차안전도평가 만족도 설문",
+      "due": "2026-12-22",
+      "dueTime": "23:59",
+      "announce": "2026-12-24",
+      "prize": "배달의민족 모바일 상품권 1만원 **50명**",
+      "meta": [
+        "4문항 · 약 1분",
+        "로그인 없음 · 이름·휴대전화",
+        "발표 12/24 개별 연락"
+      ],
+      "url": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
+      "sourceUrl": "https://newsletter1.cafe24.com/kncap/kia-ev5.html"
     },
     {
       "id": "policy_k",
@@ -1096,6 +1072,22 @@
       "sourceUrl": "https://www.cdpr.go.kr/main/?menu=346"
     },
     {
+      "id": "mabik",
+      "org": "국립해양생물자원관",
+      "title": "2026 하반기 만족도 조사 이벤트",
+      "due": "2026-12-27",
+      "dueTime": "",
+      "announce": "2026-12-29",
+      "prize": "파리바게뜨 교환권 5,000원 **50명**",
+      "meta": [
+        "약 5분 · 구글폼",
+        "인스타그램 팔로우 필요",
+        "인증 이미지 업로드 단계"
+      ],
+      "url": "https://blog.naver.com/znlstmvmfld/224519266370",
+      "sourceUrl": "https://event.bapdodi.cloud/event/18310"
+    },
+    {
       "id": "bisit_gw",
       "org": "강원관광 · 비짓강원",
       "title": "2026 SNS 만족도 설문조사",
@@ -1183,6 +1175,22 @@
       ],
       "url": "https://www.asan.go.kr/sotong/develop/opinion_poll/?tb_nm=setting_opinionPoll&m_mode=view&pds_no=2026113018072039113&PageNo=1&tab=all",
       "sourceUrl": "https://event.bapdodi.cloud/event/15627"
+    },
+    {
+      "id": "airkorea",
+      "org": "한국환경공단 · 에어코리아",
+      "title": "2026 에어코리아 고객만족도 조사",
+      "due": "2026-12-31",
+      "dueTime": "",
+      "announce": "",
+      "prize": "GS25 모바일 상품권 5,000원 **200명**",
+      "meta": [
+        "약 2분 · 누리집 팝업",
+        "1인 1회 · 로그인 없음",
+        "발표일 공지 없음 · 개별 안내"
+      ],
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "sourceUrl": "https://www.airkorea.or.kr/web/eventPopup"
     },
     {
       "id": "visit_jng",
