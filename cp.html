@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>copy helper</title>
+<style>body{font-size:20px}button{font-size:20px;padding:10px 18px;margin:4px}</style>
+</head>
+<body>
+<p>copy helper</p>
+<button onclick="cp('mixmarket-1222c-goldbox/body_p1.html')">c-p1</button>
+<button onclick="cp('mixmarket-1222c-goldbox/body_p2.html')">c-p2</button>
+<button onclick="cp('mixmarket-1222d-naver/body_p1.html')">d-p1</button>
+<button onclick="cp('mixmarket-1222d-naver/body_p2.html')">d-p2</button>
+<button onclick="cp('primefinder-1222b-yearend/body_p1.html')">e-p1</button>
+<button onclick="cp('primefinder-1222b-yearend/body_p2.html')">e-p2</button>
+<button onclick="cp('subsidytips-1222b-policy/body_p1.html')">f-p1</button>
+<button onclick="cp('subsidytips-1222b-policy/body_p2.html')">f-p2</button>
+<button onclick="cp('primetrip-1222b-danang/body_p1.html')">g-p1</button>
+<button onclick="cp('primetrip-1222b-danang/body_p2.html')">g-p2</button>
+<div id="st">ready</div>
+<script>
+const BASE = 'blog/';
+async function cp(p) {
+  const st = document.getElementById('st');
+  try {
+    st.textContent = 'fetching ' + p;
+    const r = await fetch(BASE + p);
+    const t = await r.text();
+    await navigator.clipboard.writeText(t);
+    st.textContent = 'copied ' + p + ' ' + t.length;
+  } catch (e) { st.textContent = 'err ' + e; }
+}
+</script>
+</body>
+</html>
