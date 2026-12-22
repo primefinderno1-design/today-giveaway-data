@@ -24,7 +24,7 @@ async function cp(p) {
   const st = document.getElementById('st');
   try {
     st.textContent = 'fetching ' + p;
-    const r = await fetch(BASE + p);
+    const r = await fetch(BASE + p + '?t=' + Date.now());
     const t = await r.text();
     await navigator.clipboard.writeText(t);
     st.textContent = 'copied ' + p + ' ' + t.length;
