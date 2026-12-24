@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 당첨자 발표 일정",
-  "updatedAt": "2026-12-23",
-  "count": 47,
+  "updatedAt": "2026-12-24",
+  "count": 56,
   "announcements": [
     {
       "id": "ictr",
@@ -63,7 +63,7 @@
       "prize": "투썸 아메리카노 30명",
       "method": "개별 안내",
       "url": "https://www.kofice.or.kr/www/bbs/list.do?scBbsMngSn=1&mnucd=102",
-      "note": "개별 문자 안내 · 12/23 11:40까지 진흥원 공지·아카이브 게시판(최신 6번, 12/11 새 설문)에 당첨 공지 없음"
+      "note": "개별 문자 안내 · 12/24 11:40까지 아카이브 게시판(최신 6번, 12/11 새 설문)에 당첨 공지 없음"
     },
     {
       "id": "drought",
@@ -206,6 +206,16 @@
       "note": "12/21 추첨·개별 발송 · 12/23 11:40 확인까지 당첨 공지 없음(공개 명단 없음)"
     },
     {
+      "id": "daegu_quiz383",
+      "org": "대구광역시",
+      "title": "금주의 퀴즈 제383회",
+      "date": "2026-12-21",
+      "prize": "모바일 상품권 5,000원 10명",
+      "method": "공식 공지",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+      "note": "발표됨 · 12/23 퀴즈 페이지에 당첨자 10명 게시"
+    },
+    {
       "id": "gyeyang",
       "org": "인천광역시 계양구",
       "title": "함께 만드는 계양 관광 설문 이벤트",
@@ -214,6 +224,66 @@
       "method": "공식 공지·개별 안내",
       "url": "",
       "note": "계양구청 홈페이지 게시와 개별 안내 · 12/21 11:20 누리집 공지사항 최신 12/16까지 당첨 발표 없음 · 12/23 재확인 필요"
+    },
+    {
+      "id": "kcdf",
+      "org": "한국공예디자인문화진흥원 · 공공디자인 종합정보시스템",
+      "title": "2026년 공공디자인 종합정보시스템 이용자 만족도 조사",
+      "date": "2026-12-21",
+      "prize": "투썸플레이스 아메리카노 50명",
+      "method": "공식 공지",
+      "url": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?brdType=R&thisPage=1&bbIdx=1368&searchField=titlecontent&searchText=",
+      "note": "발표됨 · 12/17 KCDF소식(110번)에 당첨자 50명(휴대폰 뒷자리 4자리) 게시 · 경품 12/21 발송 예정"
+    },
+    {
+      "id": "kihf_family",
+      "org": "한국건강가정진흥원",
+      "title": "2026년 가족친화경영 우수사례 만족도 설문조사",
+      "date": "2026-12-21",
+      "prize": "CU 모바일 상품권 5,000원권 100명",
+      "method": "공식 공지",
+      "url": "https://ffsb.kr/ffsbbod/bs/boardView.do?boardSeq=19&conSeq=2616&menuSeq=5198",
+      "note": "발표됨 · 12/21 소통게시판에 당첨자 100명 안내 · 순차 발송"
+    },
+    {
+      "id": "kto_budget",
+      "org": "한국관광공사",
+      "title": "2026 예산 절감 우수사례 국민투표",
+      "date": "2026-12-21",
+      "prize": "네이버페이 5,000원 100명",
+      "method": "공식 공지",
+      "url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=bd186dab-4aeb-422c-854b-fbc090b9d2df",
+      "note": "발표됨 · 12/21 대한민국 구석구석 이벤트 페이지에 당첨자 100명(이름·휴대폰 뒷자리) 게시 · 응모 시 입력한 휴대폰 번호로 일괄 발송 예정"
+    },
+    {
+      "id": "acrc",
+      "org": "국민권익위원회",
+      "title": "2026년 대표 홈페이지 이용자 만족도 조사",
+      "date": "2026-12-22",
+      "prize": "모바일 상품권 5,000원 50명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.acrc.go.kr/board.es?act=view&bid=2A&list_no=124030&mid=a10401010000",
+      "note": "발표됨 · 12/22 알립니다(1164번)에 당첨자 50명 안내(명단 비공개) · 12/22 발송"
+    },
+    {
+      "id": "cbitv",
+      "org": "충북인터넷방송(CBITV)",
+      "title": "2026년 충북인터넷방송 운영 만족도 설문 이벤트",
+      "date": "2026-12-22",
+      "prize": "모바일 상품권 1만원 200명",
+      "method": "공식 공지",
+      "url": "https://itv.chungbuk.go.kr/www/selectBbsNttView.do?key=16&bbsNo=1&nttNo=19221&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
+      "note": "발표됨 · 12/22 공지사항(192번)에 당첨자 200명 게시 · 1주일 이내 발송"
+    },
+    {
+      "id": "gimpo",
+      "org": "김포문화재단",
+      "title": "소곳소곳 김포 플랫폼 만족도 조사",
+      "date": "2026-12-22",
+      "prize": "모바일 교환권 1만원 10명",
+      "method": "공식 공지",
+      "url": "https://blog.naver.com/gcfculture/224526106319",
+      "note": "발표됨 · 12/22 재단 블로그에 당첨자 10명 게시"
     },
     {
       "id": "ltit",
@@ -236,6 +306,16 @@
       "note": "발표됨 · 12/23 전북특별자치도 카카오톡채널에 당첨자 100명 게시 · 경품 순차 발송"
     },
     {
+      "id": "mediastat",
+      "org": "방송통계포털",
+      "title": "방송통계 OX 퀴즈 이벤트 (12월)",
+      "date": "2026-12-23",
+      "prize": "통합 온라인 상품권 3만원 1명·치킨세트 3명·커피 200명",
+      "method": "공식 공지",
+      "url": "https://www.mediastat.or.kr/kor/event/EventWinnerPage.html?evt_info_seq=761",
+      "note": "발표됨 · 12/23 당첨자 204명 게시 · 경품 3일 이내 일괄 발송"
+    },
+    {
       "id": "mpva",
       "org": "국가보훈부 · 보훈문화 종합 포털",
       "title": "12월 보훈문화 종합 포털 퀴즈",
@@ -243,7 +323,7 @@
       "prize": "선물(모바일 상품권) 100명",
       "method": "공식 공지",
       "url": "https://culture.mpva.go.kr/actv/cult/198",
-      "note": "12/23 보훈문화 종합 포털 공지사항 게시 예정 · 12/23 11:40 현재 12월 퀴즈 발표 미게시(이용 인증 이벤트 발표만 게시)"
+      "note": "12/23 게시 예정 · 12/24 11:40까지 12월 퀴즈 당첨 공지 미게시"
     },
     {
       "id": "smg_home",
@@ -273,7 +353,57 @@
       "prize": "스타벅스 5,000원 교환권 100명",
       "method": "공식 공지",
       "url": "https://www.tongyeong.go.kr/00852/00853/00854.web",
-      "note": "시청 공지사항에 당첨자 발표 · 12/23 11:40 공지사항 최신 12/17까지 발표 없음 · 개별 문자 안내 예정"
+      "note": "시청 공지사항 게시 예정 · 12/24 11:40까지 당첨 공지 미게시 · 개별 문자 안내 예정"
+    },
+    {
+      "id": "visitbusan_wish",
+      "org": "부산관광공사 · 비짓부산",
+      "title": "비짓부산에게 바란다! 2년 연속 대상 수상 기념 이벤트",
+      "date": "2026-12-23",
+      "prize": "부산 로컬 쿠키세트 30명",
+      "method": "공식 공지",
+      "url": "https://www.visitbusan.net/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000204001000000&paging=ok&startPage=1&dataSid=6555",
+      "note": "발표됨 · 12/23 공지사항에 당첨자 30명(이름·휴대폰 끝4자리) 게시"
+    },
+    {
+      "id": "anseong_news",
+      "org": "안성시",
+      "title": "2026년 안성을 빛낸 10대 뉴스 투표",
+      "date": "2026-12-24",
+      "prize": "네이버페이 1만원 100명",
+      "method": "개별 안내",
+      "url": "https://www.anseong.go.kr/portal/bbs/view.do?bIdx=203621&mId=0501010000&ptIdx=16",
+      "note": "발표일 도래(12/24) · 별도 당첨자 발표 없이 개별 발송"
+    },
+    {
+      "id": "earthquake_quiz12",
+      "org": "행정안전부 · 지진안전 누리집",
+      "title": "2026 지진안전 누리집 12월 퀴즈 이벤트",
+      "date": "2026-12-24",
+      "prize": "올리브영 모바일 상품권 5,000원 30명",
+      "method": "공식 공지",
+      "url": "https://www.xn--le5b23c9wbqa.com/communication/event.php?ptype=view&idx=5368&page=1&code=event02",
+      "note": "발표됨 · 12/24 이벤트 게시판(5368번)에 당첨자 30명(이름·끝4자리) 게시 · 12/24 발송 예정"
+    },
+    {
+      "id": "kncap_ev5",
+      "org": "한국자동차안전평가연구원(KNCAP)",
+      "title": "2027 기아 EV5 자동차안전도평가 만족도 설문",
+      "date": "2026-12-24",
+      "prize": "배달의민족 1만원 50명",
+      "method": "개별 안내",
+      "url": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
+      "note": "발표일 도래(12/24) · 개별 연락(공개 명단 없음)"
+    },
+    {
+      "id": "kolas_mileage",
+      "org": "한국교통안전공단",
+      "title": "자동차주행거리통계 대국민 의견 설문조사",
+      "date": "2026-12-24",
+      "prize": "네이버페이 5,000원권 100명",
+      "method": "개별 안내",
+      "url": "",
+      "note": "발표일 도래(12/24) · 공개 명단 없음 · 개별 안내"
     },
     {
       "id": "mogef",
@@ -282,8 +412,28 @@
       "date": "2026-12-24",
       "prize": "커피·제과상품권 1만원 300명",
       "method": "공식 공지",
-      "url": "https://www.mogef.go.kr/cp/cpr/cp_cpr_s001.do?mid=gnr200",
-      "note": "누리집 '당첨자 발표' 게시판"
+      "url": "https://www.mogef.go.kr/cp/cpr/cp_cpr_s001d.do?mid=gnr200&bbtSn=1000020010",
+      "note": "발표됨 · 12/24 당첨자 발표 게시판(3번)에 300명 명단(8자리 일부 마스킹) 게시 · 경품 12/24 발송 예정"
+    },
+    {
+      "id": "namwon_ic",
+      "org": "남원시",
+      "title": "남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+      "date": "2026-12-24",
+      "prize": "다이소 5천원 55명 · 메가커피 아메리카노 100명",
+      "method": "공식 공지",
+      "url": "https://forms.gle/Mt7CiS7qb9GdoqcT9",
+      "note": "12/24 16:00 발표 예정"
+    },
+    {
+      "id": "seoul_10news",
+      "org": "서울특별시 × 다음",
+      "title": "2026 서울시 10대 뉴스 공익캠페인",
+      "date": "2026-12-24",
+      "prize": "치킨 기프티콘 50명 · 커피 기프티콘 300명",
+      "method": "공식 공지",
+      "url": "https://campaign.daum-kg.net/2026seoulnews/",
+      "note": "발표됨 · 12/24 캠페인 페이지에 당첨자 게시 · 개별 발송"
     },
     {
       "id": "sse",
@@ -293,7 +443,27 @@
       "prize": "치킨·피자·커피 등 360명(3개 이벤트 합산)",
       "method": "공식 공지",
       "url": "https://campaign.daum-kg.net/2026sse/",
-      "note": "12/24 11:00 캠페인 페이지에 발표"
+      "note": "발표됨 · 12/24 캠페인 페이지에 당첨자 360명(3개 이벤트 합산) 게시 · 개별 발송"
+    },
+    {
+      "id": "thesool",
+      "org": "한국농수산식품유통공사 · 더술닷컴",
+      "title": "2026 더술닷컴 채널 이용자 만족도 조사",
+      "date": "2026-12-24",
+      "prize": "네이버페이 5,000원권 120명",
+      "method": "개별 안내",
+      "url": "",
+      "note": "발표일 도래(12/24) · 공개 명단 없음 · 응모 시 연락처로 개별 안내"
+    },
+    {
+      "id": "tt_vote",
+      "org": "조세심판원",
+      "title": "2026년 우수심판례 대국민 투표",
+      "date": "2026-12-24",
+      "prize": "상품권 50만원 1명 · 교보문고 5만원 10명 · 네이버페이 1만원 100명",
+      "method": "공식 공지·개별 안내",
+      "url": "https://www.tt.go.kr/mUser/community/noticeList.do?board_idx=new",
+      "note": "투표 종료 후 1주일 이내 발표 · 12/24 11:40 기준 공지 미게시(50만원 상품권은 12/28 보고회 시상)"
     },
     {
       "id": "seoulmetro",
@@ -394,86 +564,6 @@
       "method": "공식 공지",
       "url": "https://www.uctf.or.kr/board/notice",
       "note": "발표일 미정 · 공지사항 확인"
-    },
-    {
-      "id": "kcdf",
-      "org": "한국공예디자인문화진흥원 · 공공디자인 종합정보시스템",
-      "title": "2026년 공공디자인 종합정보시스템 이용자 만족도 조사",
-      "date": "2026-12-21",
-      "prize": "투썸플레이스 아메리카노 50명",
-      "method": "공식 공지",
-      "url": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?brdType=R&thisPage=1&bbIdx=1368&searchField=titlecontent&searchText=",
-      "note": "발표됨 · 12/17 KCDF소식(110번)에 당첨자 50명(휴대폰 뒷자리 4자리) 게시 · 경품 12/21 발송 예정"
-    },
-    {
-      "id": "kto_budget",
-      "org": "한국관광공사",
-      "title": "2026 예산 절감 우수사례 국민투표",
-      "date": "2026-12-21",
-      "prize": "네이버페이 5,000원 100명",
-      "method": "공식 공지",
-      "url": "https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=bd186dab-4aeb-422c-854b-fbc090b9d2df",
-      "note": "발표됨 · 12/21 대한민국 구석구석 이벤트 페이지에 당첨자 100명(이름·휴대폰 뒷자리) 게시 · 응모 시 입력한 휴대폰 번호로 일괄 발송 예정"
-    },
-    {
-      "id": "visitbusan_wish",
-      "org": "부산관광공사 · 비짓부산",
-      "title": "비짓부산에게 바란다! 2년 연속 대상 수상 기념 이벤트",
-      "date": "2026-12-23",
-      "prize": "부산 로컬 쿠키세트 30명",
-      "method": "공식 공지",
-      "url": "https://www.visitbusan.net/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000204001000000&paging=ok&startPage=1&dataSid=6555",
-      "note": "발표됨 · 12/23 공지사항에 당첨자 30명(이름·휴대폰 끝4자리) 게시"
-    },
-    {
-      "id": "mediastat",
-      "org": "방송통계포털",
-      "title": "방송통계 OX 퀴즈 이벤트 (12월)",
-      "date": "2026-12-23",
-      "prize": "통합 온라인 상품권 3만원 1명·치킨세트 3명·커피 200명",
-      "method": "공식 공지",
-      "url": "https://www.mediastat.or.kr/kor/event/EventWinnerPage.html?evt_info_seq=761",
-      "note": "발표됨 · 12/23 당첨자 204명 게시 · 경품 3일 이내 일괄 발송"
-    },
-    {
-      "id": "daegu_quiz383",
-      "org": "대구광역시",
-      "title": "금주의 퀴즈 제383회",
-      "date": "2026-12-21",
-      "prize": "모바일 상품권 5,000원 10명",
-      "method": "공식 공지",
-      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
-      "note": "발표됨 · 12/23 퀴즈 페이지에 당첨자 10명 게시"
-    },
-    {
-      "id": "cbitv",
-      "org": "충북인터넷방송(CBITV)",
-      "title": "2026년 충북인터넷방송 운영 만족도 설문 이벤트",
-      "date": "2026-12-22",
-      "prize": "모바일 상품권 1만원 200명",
-      "method": "공식 공지",
-      "url": "https://itv.chungbuk.go.kr/www/selectBbsNttView.do?key=16&bbsNo=1&nttNo=19221&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=",
-      "note": "발표됨 · 12/22 공지사항(192번)에 당첨자 200명 게시 · 1주일 이내 발송"
-    },
-    {
-      "id": "kihf_family",
-      "org": "한국건강가정진흥원",
-      "title": "2026년 가족친화경영 우수사례 만족도 설문조사",
-      "date": "2026-12-21",
-      "prize": "CU 모바일 상품권 5,000원권 100명",
-      "method": "공식 공지",
-      "url": "https://ffsb.kr/ffsbbod/bs/boardView.do?boardSeq=19&conSeq=2616&menuSeq=5198",
-      "note": "발표됨 · 12/21 소통게시판에 당첨자 100명 안내 · 순차 발송"
-    },
-    {
-      "id": "gimpo",
-      "org": "김포문화재단",
-      "title": "소곳소곳 김포 플랫폼 만족도 조사",
-      "date": "2026-12-22",
-      "prize": "모바일 교환권 1만원 10명",
-      "method": "공식 공지",
-      "url": "https://blog.naver.com/gcfculture/224526106319",
-      "note": "발표됨 · 12/22 재단 블로그에 당첨자 10명 게시"
     }
   ]
 }
