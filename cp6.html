@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>copy helper 6</title>
+<style>body{font-size:20px}button{font-size:20px;padding:10px 18px;margin:4px}</style></head>
+<body>
+<p>copy helper 6 — 12-26 09:30</p>
+<button onclick="cp('mixmarket-1226a-goldbox-saturday/body_combined.html')">mm-1226a</button>
+<button onclick="cp('mixmarket-1226b-year-end-cleaning/body_combined.html')">mm-1226b</button>
+<div id="st">ready</div>
+<script>
+const BASE = 'https://raw.githubusercontent.com/primefinderno1-design/today-giveaway-data/main/blog/';
+async function cp(p) {
+  const st = document.getElementById('st');
+  try {
+    st.textContent = 'fetching ' + p;
+    const r = await fetch(BASE + p + '?t=' + Date.now());
+    const t = await r.text();
+    await navigator.clipboard.writeText(t);
+    st.textContent = 'copied ' + p + ' ' + t.length;
+  } catch (e) { st.textContent = 'err ' + e; }
+}
+</script></body></html>
