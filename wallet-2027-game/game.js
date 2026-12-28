@@ -722,11 +722,12 @@ function updateBlimp(dt) {
 }
 
 function drawBlimp(c) {
+  if (S.mode === 'over') return;
   const x = blimp.x, y = blimp.y;
   if (x < -290 || x > S.W + 290) return;
   const ch = CHANNELS[blimp.idx] || CHANNELS[0];
   c.save();
-  c.globalAlpha = S.mode === 'title' ? 1 : (S.mode === 'over' ? 0.5 : 0.92);
+  c.globalAlpha = S.mode === 'title' ? 1 : 0.92;
   // envelope
   c.save();
   c.translate(x, y); c.scale(blimp.dir, 1);
@@ -1263,8 +1264,8 @@ function updateHud(force) {
 }
 
 function spawn() {
-  const ramp = clamp(S.elapsed / 65, 0, 1);
-  const isObs = Math.random() < 0.5;
+  const ramp = clamp(S.elapsed / 55, 0, 1);
+  const isObs = Math.random() < (0.56 + 0.14 * ramp);
   const key = isObs ? OBS_KEYS[(Math.random() * OBS_KEYS.length) | 0] : weightedPick(ITEM_WEIGHTS);
   const margin = 44;
   let x = margin + Math.random() * (S.W - margin * 2);
@@ -1365,7 +1366,7 @@ function updatePlay(dt) {
   S.spawnT -= dt;
   if (S.spawnT <= 0) {
     spawn();
-    S.spawnT = (0.78 - 0.28 * ramp) * (0.86 + Math.random() * 0.28);
+    S.spawnT = (0.68 - 0.30 * ramp) * (0.86 + Math.random() * 0.28);
   }
 
   // objects
