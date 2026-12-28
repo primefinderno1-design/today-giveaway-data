@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>겨울 썰매 질주</title>
+<meta name="description" content="겨울 노을 설원을 달리는 3D 눈썰매 다운힐. 좌우로 드래그해 나무와 바위를 피하고, 점프대와 부스트 게이트를 지나 결승선까지 질주하세요.">
+<meta name="theme-color" content="#141737">
+<meta property="og:type" content="website">
+<meta property="og:title" content="겨울 썰매 질주">
+<meta property="og:description" content="노을 진 설원을 썰매 타고 한 번에 내려가자!">
+<meta property="og:url" content="https://primefinderno1-design.github.io/today-giveaway-data/sled-ad-game/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="겨울 썰매 질주">
+<meta name="twitter:description" content="노을 진 설원을 썰매 타고 한 번에 내려가자!">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181d4a'/%3E%3Cpath d='M10 40h34a8 8 0 0 0 8-8V22' fill='none' stroke='%23ffd15c' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M16 46h32M22 30v10M46 30v10' stroke='%23ffffff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- 3D 무대 -->
+  <div id="stage" aria-hidden="true"></div>
+  <div id="vignette"></div>
+  <div id="speedLines"></div>
+  <div id="hitFlash"></div>
+
+  <!-- 플레이 HUD -->
+  <header id="hud" class="hidden" aria-live="off">
+    <div class="hud-left">
+      <div class="hud-dist nowrap"><span id="hudDist">0</span><span class="unit">m</span></div>
+      <div class="hud-best nowrap">최고 기록 <b id="hudBest">0</b> m</div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-lives" id="hudLives" aria-label="남은 체력"><i></i><i></i><i></i></div>
+      <button id="muteBtn" class="icon-btn" type="button" aria-label="소리 켜기 / 끄기" aria-pressed="false">
+        <svg class="ico-on" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.5v5h3.6l4.9 3.8V5.7L7.6 9.5H4z" fill="currentColor" stroke="none"/>
+          <path d="M15.6 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/>
+        </svg>
+        <svg class="ico-off" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 9.5v5h3.6l4.9 3.8V5.7L7.6 9.5H4z" fill="currentColor" stroke="none"/>
+          <path d="M16 9.6l4.6 4.8M20.6 9.6L16 14.4"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- 첫 화면 -->
+  <section id="titleScreen" class="screen">
+    <div class="title-top">
+      <div class="eyebrow nowrap"><i></i>겨울 노을 설원 다운힐</div>
+      <h1 class="logo">
+        <span class="l1 nowrap">겨울 썰매</span>
+        <span class="l2 nowrap">질주</span>
+      </h1>
+      <p class="tagline nowrap">좌우로 드래그해 썰매를 조종하세요</p>
+    </div>
+    <div class="title-cta">
+      <div class="title-best nowrap hidden" id="titleBest">최고 기록 <b id="titleBestVal">0</b> m</div>
+      <button id="startBtn" class="btn btn-gold btn-start" type="button">시작하기</button>
+    </div>
+  </section>
+
+  <!-- 결과 화면 -->
+  <section id="resultScreen" aria-hidden="true">
+    <div class="res-inner">
+      <div class="res-eyebrow nowrap" id="resEyebrow">결승선 통과!</div>
+      <div class="res-dist nowrap"><span id="resDist">0</span><span class="unit">m</span></div>
+      <div class="res-sub nowrap" id="resSub">완주 거리</div>
+
+      <div class="res-chips">
+        <span class="chip nowrap" id="resBestChip">최고 기록 0 m</span>
+        <span class="chip chip-new nowrap hidden" id="resNew">신기록</span>
+        <span class="chip nowrap" id="resCoinChip">코인 0개</span>
+      </div>
+
+      <button id="againBtn" class="btn btn-gold btn-wide" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.8 4.6v4.4h-4.4"/></svg>
+        다시 도전
+      </button>
+
+      <div class="res-divider"><span class="nowrap">더 즐길 거리</span></div>
+      <nav class="cta-list" id="ctaList" aria-label="추천 콘텐츠"></nav>
+      <div class="cta-more nowrap" id="ctaMore"></div>
+    </div>
+  </section>
+
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
