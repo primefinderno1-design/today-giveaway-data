@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-29",
-  "count": 409,
+  "updatedAt": "2026-12-30",
+  "count": 429,
   "events": [
     {
       "id": "gbsb_quiz",
@@ -3810,6 +3810,22 @@
       "sourceUrl": "https://blog.naver.com/geri_blog/224520552291"
     },
     {
+      "id": "jeju_research_survey",
+      "org": "제주관광공사",
+      "title": "제주관광공사 연구조사 보고서에 대한 만족도 조사",
+      "due": "2026-12-31",
+      "dueTime": "",
+      "announce": "2027-01-05",
+      "prize": "네이버페이 포인트 1만원 **300명**",
+      "meta": [
+        "보고서 열람 경험 선별문항",
+        "구글폼 설문 약 5분",
+        "발표 1/5 개별 연락"
+      ],
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l-MZTXGSg/viewform",
+      "sourceUrl": "https://eventmoa.net/event/u1798563637125-8132ad16"
+    },
+    {
       "id": "khnp_tech_sns",
       "org": "한국전력기술",
       "title": "2026 한국전력기술 SNS 만족도 조사 이벤트",
@@ -4519,6 +4535,22 @@
       ],
       "url": "https://event.bapdodi.cloud/event/u1798117237728-60270ec7",
       "sourceUrl": "https://event.bapdodi.cloud/event/u1798117237728-60270ec7"
+    },
+    {
+      "id": "dongah_graduate_survey",
+      "org": "동아대학교",
+      "title": "2026년 동아대학교 졸업생 만족도 조사",
+      "due": "2026-12-31",
+      "dueTime": "",
+      "announce": "",
+      "prize": "20,000원 상당 기프티콘 **100여명**",
+      "meta": [
+        "2024.2~2026.8 졸업생 대상",
+        "구글폼 설문",
+        "발표일 공지 없음"
+      ],
+      "url": "https://forms.gle/bY69YTUm7wqfMS17A",
+      "sourceUrl": "https://eventmoa.net/event/u1798563640089-f9dcbd47"
     },
     {
       "id": "ekr_webzine",
@@ -5258,6 +5290,22 @@
       "sourceUrl": "https://eventmoa.net/event/u1798470048701-9416b686"
     },
     {
+      "id": "daegu_quiz385",
+      "org": "대구광역시",
+      "title": "금주의 퀴즈 제385회",
+      "due": "2027-01-03",
+      "dueTime": "",
+      "announce": "2027-01-04",
+      "prize": "모바일 상품권 5,000원 상당 **10명**",
+      "meta": [
+        "정답 '패스' (D-패스)",
+        "성명·성별·연령·휴대폰·거주지역 입력",
+        "로그인 없음 · 발표 1/4"
+      ],
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "sourceUrl": "https://eventmoa.net/event/u1798520485016-f5241fb5"
+    },
+    {
       "id": "ulsan_tv_siktam",
       "org": "울산광역시",
       "title": "[식탐기행] 성남동 영크크 투어 편 댓글 이벤트",
@@ -5288,6 +5336,22 @@
       ],
       "url": "https://forms.gle/XsjHGXSHwop6443s8",
       "sourceUrl": "https://eventmoa.net/event/25489"
+    },
+    {
+      "id": "mpb_dontworry_jan",
+      "org": "기획예산처",
+      "title": "기획예산처 돈워리 Money 예산 퀴즈 이벤트 (12/29~1/3)",
+      "due": "2027-01-03",
+      "dueTime": "",
+      "announce": "2027-01-05",
+      "prize": "5천원 상당 편의점 쿠폰 **10명**",
+      "meta": [
+        "인스타그램 댓글 + 구글폼 작성",
+        "12/29~1/3 진행",
+        "발표 1/5"
+      ],
+      "url": "https://www.facebook.com/mpbkorea/posts/pfbid0ti3LZ1duZetNFLh36oNenRmpj6uzsX3Y1YGdF6U3XoehfCLVnGZJWR3SRcjeEUgkl",
+      "sourceUrl": "https://eventmoa.net/event/u1798542069480-f2cad8fd"
     },
     {
       "id": "ggoe_phoneoff",
@@ -5477,6 +5541,22 @@
       "sourceUrl": "https://blog.naver.com/necblog/224524706459"
     },
     {
+      "id": "parti_civic_survey",
+      "org": "빠띠 Parti Co-op",
+      "title": "광장 이후 2년 광장시민 공론조사 — 대학생 시국선언",
+      "due": "2027-01-03",
+      "dueTime": "",
+      "announce": "",
+      "prize": "네이버페이 5만원 상당 등 **50명**",
+      "meta": [
+        "AI·매크로 대리 응답 금지",
+        "공론조사 설문",
+        "발표 개별 안내"
+      ],
+      "url": "https://www.facebook.com/PartiUnion/posts/pfbid0LinA2rZSaniQKu7gKur7swLytWphqejMGo9MFGofGTYJsFtb96aQQiGeUhQ4GAYTl",
+      "sourceUrl": "https://www.facebook.com/PartiUnion/posts/pfbid0LinA2rZSaniQKu7gKur7swLytWphqejMGo9MFGofGTYJsFtb96aQQiGeUhQ4GAYTl"
+    },
+    {
       "id": "whipic_wickhind",
       "org": "유네스코세계유산국제해석설명센터(WHIPIC)",
       "title": "〈We Pick-HIND〉 유튜브 댓글 이벤트",
@@ -5506,6 +5586,22 @@
       ],
       "url": "https://event.bapdodi.cloud/event/24384",
       "sourceUrl": "https://event.bapdodi.cloud/event/24384"
+    },
+    {
+      "id": "anyang_ai_secretary",
+      "org": "안양시",
+      "title": "AI시민비서 오픈 기념 — 궁금한 건 시민비서에게 물어봐!",
+      "due": "2027-01-04",
+      "dueTime": "",
+      "announce": "2027-01-06",
+      "prize": "커피 쿠폰 **100명**",
+      "meta": [
+        "AI시민비서 이용 후 네이버폼 설문",
+        "네이버 로그인 필요",
+        "발표 1/6 15:00"
+      ],
+      "url": "https://form.naver.com/response/EYy3WzFfLS4",
+      "sourceUrl": "https://www.facebook.com/anyanglove/posts/pfbid0tySUxphEJUxLUTFHHs85LEmDgS7FCoQcdNvPt1AVSL7mnQPoHdEHWDWcH4RdfjmQl"
     },
     {
       "id": "sejong_s_membership",
@@ -5731,6 +5827,22 @@
       "sourceUrl": "https://ddalkak.work/events/moleg-best-task-public-vote-2612"
     },
     {
+      "id": "incheonsinbo_survey",
+      "org": "인천신용보증재단",
+      "title": "SNS 채널 이용 만족도 설문조사 이벤트",
+      "due": "2027-01-05",
+      "dueTime": "",
+      "announce": "2027-01-06",
+      "prize": "스타벅스 바닐라라떼 Tall **20명**",
+      "meta": [
+        "인스타그램 팔로우 + 폼 제출",
+        "설문",
+        "발표 1/6"
+      ],
+      "url": "https://www.facebook.com/incheonsinbo/posts/pfbid02XsQqas5wsAa9MiAZzyTCJGYGaovBzuT3gZZFcZ5EEhNeSwrBJuE6U2RSaSZdGcVVl",
+      "sourceUrl": "https://eventmoa.net/event/u1798542077406-51959ef5"
+    },
+    {
       "id": "gie_woodol_survey",
       "org": "광주인재평생교육진흥원",
       "title": "웹진 무돌씨의 마르지 않는 샘 2026년 만족도 조사",
@@ -5744,6 +5856,22 @@
       ],
       "url": "https://www.facebook.com/giegwangju/posts/pfbid02ZQjyoXhgibvsaonzheTwFy9BxJ68Rwb2H2dtALha1apkbfj7E9zTM16oUZfmwWb6l",
       "sourceUrl": "https://www.facebook.com/giegwangju/posts/pfbid02ZQjyoXhgibvsaonzheTwFy9BxJ68Rwb2H2dtALha1apkbfj7E9zTM16oUZfmwWb6l"
+    },
+    {
+      "id": "gunwi_newyear_wish",
+      "org": "군위군",
+      "title": "2027 새해 소원 이벤트",
+      "due": "2027-01-05",
+      "dueTime": "",
+      "announce": "2027-01-12",
+      "prize": "투썸플레이스 커피 모바일 교환권 **30명**",
+      "meta": [
+        "공식 SNS 팔로우 + 댓글 인증 캡처",
+        "네이버 폼 제출",
+        "발표 1/12"
+      ],
+      "url": "https://www.facebook.com/gunwigun/posts/pfbid02tPUU1LS4JyA4dV236PH2E6q4xtDveVrG2bKzNmiVNKzV8fiEW3LgMzLMmhv4wtShl",
+      "sourceUrl": "https://eventmoa.net/event/u1798527694525-f1f18a2d"
     },
     {
       "id": "keri_newyear_wish",
@@ -5825,6 +5953,22 @@
       "sourceUrl": "https://www.ice-care.co.kr/load.asp?subPage=510.View&idx=44"
     },
     {
+      "id": "knou_library_survey",
+      "org": "한국방송통신대학교 도서관",
+      "title": "북 큐레이션 서비스 만족도 설문조사",
+      "due": "2027-01-06",
+      "dueTime": "",
+      "announce": "2027-01-13",
+      "prize": "모바일 상품권 1만원권 **7명**",
+      "meta": [
+        "네이버폼 설문",
+        "학번·교번 입력 (재학생·교직원)",
+        "발표 1/13"
+      ],
+      "url": "https://form.naver.com/response/HvYyI8FrBP5",
+      "sourceUrl": "https://cs.knou.ac.kr/bbs/knou/51/823885/artclView.do"
+    },
+    {
       "id": "snuh_gangnam_essay",
       "org": "서울대학교병원 강남센터",
       "title": "[감상평이벤트] 우울할 때 파이팅보다 이것 바르는 게 나은 이유",
@@ -5870,6 +6014,36 @@
       ],
       "url": "https://blog.naver.com/2000healthcenter/224529445620",
       "sourceUrl": "https://blog.naver.com/2000healthcenter/224529445620"
+    },
+    {
+      "id": "baekseok_univ_quiz",
+      "org": "백석대학교 충남형 계약학과",
+      "title": "빈칸 퀴즈 이벤트",
+      "due": "2027-01-07",
+      "dueTime": "",
+      "announce": "2027-01-08",
+      "prize": "스타벅스 e카드교환권 1만원권 **10명**",
+      "meta": [
+        "인스타그램 팔로우 + 퀴즈·댓글",
+        "발표 1/8"
+      ],
+      "url": "https://www.facebook.com/permalink.php?id=61591737183344&story_fbid=pfbid0zL9AjhzjzmsyaJcvUp1zbineK1MwoFuirSDLKNF8RR51BbwvQQHy9KZXS9TsEdP5l",
+      "sourceUrl": "https://eventmoa.net/event/u1798535057420-d46e6587"
+    },
+    {
+      "id": "jntle_gentle_news",
+      "org": "전남인재평생교육진흥원",
+      "title": "웹진 젠틀뉴스 만족도 조사 및 SNS 구독 이벤트",
+      "due": "2027-01-07",
+      "dueTime": "",
+      "announce": "2027-01-11",
+      "prize": "커피 쿠폰 **20명**",
+      "meta": [
+        "SNS 구독 후 설문 참여",
+        "발표 1/11"
+      ],
+      "url": "https://www.facebook.com/jntle1/posts/pfbid027dLByWsd7JJArkZDuRX9xiDngea1MLJe2KobQemKDU4H3eZLtEnvSvFFx8kCjfBTl",
+      "sourceUrl": "https://eventmoa.net/event/u1798505989600-19f1b6a4"
     },
     {
       "id": "dangjin_carbon",
@@ -5952,6 +6126,21 @@
       "sourceUrl": "https://eventmoa.net/event/25356"
     },
     {
+      "id": "kriss_quiz_e11",
+      "org": "한국표준과학연구원(KRISS)",
+      "title": "KRISS 과학토크 사각지대 EP.1-1 초성 퀴즈 이벤트",
+      "due": "2027-01-08",
+      "dueTime": "",
+      "announce": "2027-01-13",
+      "prize": "배달의민족 5천원 기프티콘 **20명**",
+      "meta": [
+        "유튜브 채널 구독 + 초성 퀴즈",
+        "발표 1/13"
+      ],
+      "url": "https://blog.naver.com/krisspr/224535522350",
+      "sourceUrl": "https://eventmoa.net/event/26164"
+    },
+    {
       "id": "koagi",
       "org": "한국수목원정원관리원",
       "title": "『녹녹, 자연을 두드리다』 사보 가을·겨울호 만족도 조사",
@@ -6031,6 +6220,37 @@
       "sourceUrl": "https://eventmoa.net/event/u1798470062383-7c67d1ad"
     },
     {
+      "id": "maxbong_newyear_2027",
+      "org": "맥스봉 탐구생활 (맥소노미)",
+      "title": "2027년, 맥스봉에게 새해 덕담 한마디!",
+      "due": "2027-01-08",
+      "dueTime": "",
+      "announce": "",
+      "prize": "네이버페이 3,000원 쿠폰 참여자 전원",
+      "meta": [
+        "듣고 싶은 이야기 선택 + 이메일 주소",
+        "참여 기간 12/28~1/8",
+        "수령 안내 1/13 · 발송 1/15"
+      ],
+      "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xfVq7k9oOUWetmR5OvCAJ4TgmR4Tbg1IkriubUI5MFpUNUhSTkZWUVFTS0ZURlJLT1czNVJLTkk0Ty4u",
+      "sourceUrl": "https://eventmoa.net/event/u1798570843839-5a8e8662"
+    },
+    {
+      "id": "pyeongtaek_1530_challenge",
+      "org": "평택시 송탄보건소",
+      "title": "1530 걷기·근력운동 챌린지 1기 모집",
+      "due": "2027-01-08",
+      "dueTime": "",
+      "announce": "",
+      "prize": "모바일 상품권 **50명**",
+      "meta": [
+        "카카오톡 채널 추가 후 신청서 제출",
+        "챌린지 참여자 모집"
+      ],
+      "url": "https://blog.naver.com/pt_story/224534950211",
+      "sourceUrl": "https://eventmoa.net/event/26127"
+    },
+    {
       "id": "befm_dec4",
       "org": "부산영어방송(BeFM)",
       "title": "김조한의 처음 듣는 이야긴데 EP 7 — 국립부산과학관 편 댓글 이벤트",
@@ -6061,6 +6281,22 @@
       ],
       "url": "https://blog.naver.com/ssf_official/224528866538",
       "sourceUrl": "https://blog.naver.com/ssf_official/224528866538"
+    },
+    {
+      "id": "kvic_survey2026",
+      "org": "한국벤처투자(KVIC)",
+      "title": "2026년 기관 만족도 조사 이벤트",
+      "due": "2027-01-10",
+      "dueTime": "",
+      "announce": "2027-01-12",
+      "prize": "네이버페이 3,000원 포인트 **30명**",
+      "meta": [
+        "구글폼 설문 약 3분",
+        "이름·휴대폰·직업군·연령대",
+        "발표 1/12"
+      ],
+      "url": "https://forms.gle/G9fYEqmTUW6Uc2sf8",
+      "sourceUrl": "https://www.facebook.com/KVIC1to9/posts/pfbid0Mzw6PhfWnQW9YuSNkQU7AhX9DVrgWfakrpPvEXUFcuJrRYf1kUSxzmbKZqZo3324l"
     },
     {
       "id": "nonsan_newyear_wish",
@@ -6141,6 +6377,22 @@
       ],
       "url": "https://www.instagram.com/p/DherlBmn_X_/",
       "sourceUrl": "https://eventmoa.net/event/25926"
+    },
+    {
+      "id": "busan_gangseo_quiz12",
+      "org": "부산광역시 강서구청",
+      "title": "부산 강서구보 2026년 12월호 퀴즈 이벤트",
+      "due": "2027-01-10",
+      "dueTime": "",
+      "announce": "",
+      "prize": "모바일 상품권 2만원권 **10명**",
+      "meta": [
+        "인스타그램 팔로우 + 이미지 속 QR 접속",
+        "강서구보 4면 정답·이름·연락처",
+        "발표 1월호 강서구보"
+      ],
+      "url": "https://www.facebook.com/bsgangseo/posts/pfbid0285KkWz95u7HGpLuPp24Jcj6CeMzEbZADTM8ALZ3FVzxEMkT7bbn7gLbDoVyxKhWol",
+      "sourceUrl": "https://eventmoa.net/event/u1798542083509-daf2946e"
     },
     {
       "id": "cufs_book_december",
@@ -6271,6 +6523,21 @@
       "sourceUrl": "https://eventmoa.net/event/25395"
     },
     {
+      "id": "eunsung_55_survey",
+      "org": "은성전기",
+      "title": "창립 55주년 고객 의견 감사 이벤트",
+      "due": "2027-01-17",
+      "dueTime": "",
+      "announce": "2027-01-22",
+      "prize": "네이버페이 포인트 1만원 **10명**",
+      "meta": [
+        "네이버 로그인 후 폼 설문",
+        "발표 1/22"
+      ],
+      "url": "https://blog.naver.com/silverstar-cs/224535271240",
+      "sourceUrl": "https://eventmoa.net/event/26118"
+    },
+    {
       "id": "sancheong_gotgam_fest",
       "org": "산청군 · 지리산산청곶감축제",
       "title": "제20회 지리산산청곶감축제 SNS 이벤트",
@@ -6317,6 +6584,22 @@
       ],
       "url": "https://form.naver.com/response/JF5JNqldAvq",
       "sourceUrl": "https://eventmoa.net/event/u1798484607750-04d2744f"
+    },
+    {
+      "id": "junggu_newsletter_survey",
+      "org": "대전광역시 중구청",
+      "title": "2026년 중구소식지 만족도 설문조사",
+      "due": "2027-01-22",
+      "dueTime": "",
+      "announce": "",
+      "prize": "대전 중구 지역화폐 중구통 포인트 **5,000원**",
+      "meta": [
+        "구글폼 설문 약 5분",
+        "설문 이벤트 응모 선택 후 이름·연락처",
+        "발표일 공지 없음"
+      ],
+      "url": "https://forms.gle/ZRZKWePok1NqUekM6",
+      "sourceUrl": "https://www.facebook.com/lovejunggu/posts/pfbid02FD7xH6oRGuXHAQDvJAmarpSumSjCYhTdZgsa7cyyLfF9MESmKKVKvFjBuhAUXXNl"
     },
     {
       "id": "icouncil_hidden_space",
@@ -6367,6 +6650,22 @@
       "sourceUrl": "http://webzineforyou.com/contents/vol165/sub27.html"
     },
     {
+      "id": "meraki_suwon_art",
+      "org": "수원시립미술관 (MERAKI)",
+      "title": "2027 기념품 아이디어 공모 — 아이디어 한 줄 설문 이벤트",
+      "due": "2027-01-31",
+      "dueTime": "",
+      "announce": "2027-02-15",
+      "prize": "모바일 커피 쿠폰 **50명**",
+      "meta": [
+        "미술관 누리집·공식 SNS QR로 네이버 설문",
+        "참여 기간 12/30~1/31",
+        "발표 2/15"
+      ],
+      "url": "https://blog.naver.com/dreamscometruestory/224535053354",
+      "sourceUrl": "https://eventmoa.net/event/26032"
+    },
+    {
       "id": "kbch_biosafety_quiz",
       "org": "한국바이오안전성정보센터",
       "title": "《바이오세이프티》 27권 6호 바이오 퀴즈 이벤트",
@@ -6381,6 +6680,22 @@
       ],
       "url": "https://form.naver.com/response/LKLgrxNgNZs",
       "sourceUrl": "https://www.kbchwebzine.or.kr/272"
+    },
+    {
+      "id": "kca_media77_quiz",
+      "org": "한국방송통신전파진흥원(KCA)",
+      "title": "〈미디어 이슈 & 트렌드〉 77호 퀴즈 이벤트",
+      "due": "2027-01-31",
+      "dueTime": "",
+      "announce": "",
+      "prize": "메가MGC커피 아메리카노 **100명**",
+      "meta": [
+        "정답 'NAB'",
+        "네이버폼에 정답·성함·연락처",
+        "발표 78호 웹진"
+      ],
+      "url": "https://form.naver.com/response/6WbAiHeF2vl",
+      "sourceUrl": "https://eventmoa.net/event/u1798520502133-cab10673"
     },
     {
       "id": "mpm_error",
