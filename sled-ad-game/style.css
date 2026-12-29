@@ -98,7 +98,9 @@ button { font-family: inherit; }
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 75% 62% at 50% 46%, rgba(8, 6, 30, 0) 52%, rgba(8, 6, 30, 0.42) 100%);
+  background:
+    radial-gradient(ellipse 75% 62% at 50% 46%, rgba(8, 6, 30, 0) 52%, rgba(8, 6, 30, 0.46) 100%),
+    linear-gradient(180deg, rgba(28, 40, 108, 0.14) 0%, rgba(28, 40, 108, 0) 22%, rgba(255, 138, 70, 0) 76%, rgba(255, 126, 52, 0.14) 100%);
 }
 
 #speedLines {
@@ -115,7 +117,7 @@ button { font-family: inherit; }
   mask-image: radial-gradient(ellipse 48% 44% at 50% 56%, transparent 68%, #000 100%);
   mix-blend-mode: screen;
 }
-#speedLines.on { opacity: 0.42; }
+#speedLines.on { opacity: 0.5; }
 
 #hitFlash {
   position: absolute;
@@ -370,9 +372,9 @@ button { font-family: inherit; }
   justify-content: center;
   padding: calc(env(safe-area-inset-top, 0px) + 20px) 20px calc(env(safe-area-inset-bottom, 0px) + 16px);
   background: linear-gradient(180deg,
-    rgba(10, 12, 40, 0.36) 0%,
-    rgba(10, 12, 40, 0.78) 34%,
-    rgba(8, 8, 28, 0.94) 100%);
+    rgba(10, 12, 40, 0.2) 0%,
+    rgba(10, 12, 40, 0.62) 34%,
+    rgba(8, 8, 28, 0.9) 100%);
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
