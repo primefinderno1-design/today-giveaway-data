@@ -2,8 +2,8 @@
   "schema": 1,
   "app": "giveaway-finder",
   "title": "오늘뭐뿌려? · 매일 경품 응모 알리미",
-  "updatedAt": "2026-12-30",
-  "count": 429,
+  "updatedAt": "2026-12-31",
+  "count": 449,
   "events": [
     {
       "id": "gbsb_quiz",
@@ -4001,6 +4001,21 @@
       "sourceUrl": "https://www.youtube.com/watch?v=twBUw8XyXZY"
     },
     {
+      "id": "hyundai_blog_quiz_dec",
+      "org": "현대해상",
+      "title": "현대해상 블로그 12월 콘텐츠 퀴즈 이벤트",
+      "due": "2026-12-31",
+      "dueTime": "",
+      "announce": "2027-01-07",
+      "prize": "배달의민족 모바일상품권 1만원권 10명",
+      "meta": [
+        "네이버 블로그 이웃 추가 후 비밀 댓글",
+        "발표 1/7"
+      ],
+      "url": "https://blog.naver.com/goodngoodblog/224526444617",
+      "sourceUrl": "https://eventmoa.net/event/u1798642793939-b92981de"
+    },
+    {
       "id": "incheon_airport_santa",
       "org": "인천국제공항공사",
       "title": "산타의 빠른 출국을 도와주세요! 퀴즈 이벤트",
@@ -5402,6 +5417,21 @@
       "sourceUrl": "https://www.facebook.com/withLHofficial/posts/pfbid0nvSBiLDfyC1VqwjvrcFoiKpDp8gaSQ8c7BuvmwHN85tCU2fDVeF86qLj9GyR83WSl"
     },
     {
+      "id": "yeoncheon_paleo_quiz",
+      "org": "연천군",
+      "title": "연천 세계 구석기 엑스포 퀴즈 이벤트",
+      "due": "2027-01-03",
+      "dueTime": "",
+      "announce": "2027-01-06",
+      "prize": "네이버페이 1만원권 70명",
+      "meta": [
+        "인스타그램 팔로우 + 정답 댓글",
+        "발표 1/6"
+      ],
+      "url": "https://www.instagram.com/p/DhjmEhKh9kg/",
+      "sourceUrl": "https://eventmoa.net/event/26591"
+    },
+    {
       "id": "airportrail_job",
       "org": "공항철도",
       "title": "직무체험 영상 댓글 이벤트",
@@ -5843,6 +5873,52 @@
       "sourceUrl": "https://eventmoa.net/event/u1798542077406-51959ef5"
     },
     {
+      "id": "kdone_quiz_jan",
+      "org": "경동원",
+      "title": "고단열 단열재의 비밀! 세이프보드 1면준불연 플러스 퀴즈 이벤트",
+      "due": "2027-01-05",
+      "dueTime": "",
+      "announce": "2027-01-06",
+      "prize": "메가커피 아메리카노 기프티콘 5명",
+      "meta": [
+        "네이버 블로그 이웃 추가 후 댓글로 정답",
+        "발표 1/6"
+      ],
+      "url": "https://blog.naver.com/kdone1/224535337153",
+      "sourceUrl": "https://eventmoa.net/event/26460"
+    },
+    {
+      "id": "hanabank_retire_quiz",
+      "org": "하나은행",
+      "title": "퇴직연금 지금부터 알아둬야 하나요? 퀴즈 이벤트",
+      "due": "2027-01-05",
+      "dueTime": "",
+      "announce": "2027-01-07",
+      "prize": "배달의민족 2만원권 3명",
+      "meta": [
+        "인스타그램 퀴즈 정답 댓글",
+        "발표 1/7"
+      ],
+      "url": "https://www.instagram.com/p/DhkR-muo4CM/",
+      "sourceUrl": "https://eventmoa.net/event/26581"
+    },
+    {
+      "id": "ebs_haetongso_8",
+      "org": "EBSCulture (EBS 교양)",
+      "title": "[찾아가는 서울시의회 퀴즈쇼] 해통소통 탐험대 시즌2 8회 선사초 편",
+      "due": "2027-01-05",
+      "dueTime": "",
+      "announce": "2027-01-08",
+      "prize": "올리브영 모바일 상품권 5천원권 10명",
+      "meta": [
+        "유튜브 구독·좋아요·퀴즈 댓글",
+        "네이버폼 참여 정보 제출",
+        "발표 1/8"
+      ],
+      "url": "https://www.youtube.com/watch?v=FN_EAc5f4EE",
+      "sourceUrl": "https://eventmoa.net/event/26536"
+    },
+    {
       "id": "gie_woodol_survey",
       "org": "광주인재평생교육진흥원",
       "title": "웹진 무돌씨의 마르지 않는 샘 2026년 만족도 조사",
@@ -5903,6 +5979,38 @@
       ],
       "url": "https://mvoting.seoul.go.kr/100157",
       "sourceUrl": "https://mvoting.seoul.go.kr/100157"
+    },
+    {
+      "id": "busan_shared_univ_quiz",
+      "org": "부산공유대학",
+      "title": "밸런스 게임 & 빈칸 퀴즈 이벤트",
+      "due": "2027-01-06",
+      "dueTime": "",
+      "announce": "2027-01-08",
+      "prize": "네이버페이 5만원권 등 18명",
+      "meta": [
+        "인스타그램 팔로우 필수",
+        "밸런스 게임 선택 + 퀴즈 정답 댓글",
+        "발표 1/8"
+      ],
+      "url": "https://www.instagram.com/p/Dhj2gV1GP-I/",
+      "sourceUrl": "https://eventmoa.net/event/26702"
+    },
+    {
+      "id": "kiat_itube_survey2",
+      "org": "한국산업기술진흥원(KIAT)",
+      "title": "2026 i-Tube 2차 만족도 조사 이벤트",
+      "due": "2027-01-06",
+      "dueTime": "",
+      "announce": "2027-01-08",
+      "prize": "이삭토스트 1만원권 **60명**",
+      "meta": [
+        "구글폼 만족도 조사(약 3~5분)",
+        "성명·휴대전화번호 입력",
+        "발표 1/8"
+      ],
+      "url": "https://forms.gle/gRteSJbaCrRS441fA",
+      "sourceUrl": "https://www.facebook.com/kiat.or.kr/posts/pfbid0ZG7tP6NfCdHqwQ3FsHjdXosbBzRDQGKU9u8KY2GHpJvtmKqbDW4cAmDvJM3Z1nPDl"
     },
     {
       "id": "siheung_council_tarot",
@@ -6173,6 +6281,21 @@
       "sourceUrl": "https://www.instagram.com/p/DhEjTaOiQji/"
     },
     {
+      "id": "soudal_quiz",
+      "org": "수달(Soudal) 코리아",
+      "title": "수달 신제품 출시 기념 퀴즈 이벤트",
+      "due": "2027-01-08",
+      "dueTime": "",
+      "announce": "2027-01-15",
+      "prize": "스타벅스 5만원·3만원 상품권 등 108명",
+      "meta": [
+        "인스타그램 이벤트 페이지에서 정답 입력",
+        "발표 1/15"
+      ],
+      "url": "https://www.instagram.com/p/DhU318znzP6/",
+      "sourceUrl": "https://eventmoa.net/event/26391"
+    },
+    {
       "id": "gmcity_talk",
       "org": "광명시",
       "title": "광명시장과 어떤 이야기를 나누고 싶으세요? 2027년 시민과의 대화 사전 설문조사",
@@ -6267,6 +6390,21 @@
       "sourceUrl": "https://eventmoa.net/event/24891"
     },
     {
+      "id": "dg_market_blank_quiz",
+      "org": "대구전통시장진흥재단",
+      "title": "대구전통시장진흥재단 빈칸 퀴즈 이벤트",
+      "due": "2027-01-10",
+      "dueTime": "",
+      "announce": "2027-01-11",
+      "prize": "모바일 온누리상품권 1만원권 25명",
+      "meta": [
+        "SNS 팔로우·좋아요 인증사진 + 정답 네이버폼",
+        "발표 1/11"
+      ],
+      "url": "https://www.instagram.com/p/Dhj5gQqJx3s/",
+      "sourceUrl": "https://eventmoa.net/event/u1798657232394-be5851b3"
+    },
+    {
       "id": "ssf_wishlist",
       "org": "삼성물산 패션부문 스프로그",
       "title": "패션회사 직원들은 새해에 뭘 사고 싶을까? SSF샵 위시리스트 댓글 이벤트",
@@ -6313,6 +6451,21 @@
       ],
       "url": "https://www.instagram.com/p/DheVzNivIBm/",
       "sourceUrl": "https://eventmoa.net/event/25917"
+    },
+    {
+      "id": "seominkinfa_consonant_dec",
+      "org": "서민금융진흥원",
+      "title": "12월간 서금원 초성퀴즈 이벤트",
+      "due": "2027-01-10",
+      "dueTime": "",
+      "announce": "2027-01-12",
+      "prize": "네이버페이 상품권 1만원 5명",
+      "meta": [
+        "공식 SNS 팔로우 후 초성퀴즈 댓글",
+        "발표 1/12"
+      ],
+      "url": "https://www.facebook.com/seominkinfa/posts/pfbid0FHVPJzHCDbS8e9CXuVnn9RuZqxMZAysCzvt3AFsxhu6X2u8YQK7zaL6BbTVmTS1El",
+      "sourceUrl": "https://eventmoa.net/event/u1798585379284-a23c4ed7"
     },
     {
       "id": "khnp_energy_delivery2",
@@ -6443,6 +6596,21 @@
       "sourceUrl": "https://eventmoa.net/event/u1798261263102-41b1a8bb"
     },
     {
+      "id": "songpa_innov_eval",
+      "org": "송파구청",
+      "title": "2026년 지방자치단체 혁신평가 국민체감도 조사",
+      "due": "2027-01-10",
+      "dueTime": "",
+      "announce": "",
+      "prize": "기계식 키보드 4명·치킨 교환권 50명·커피 400명",
+      "meta": [
+        "소통24 로그인 후 우수사례 7건 투표",
+        "발표 공지 없음"
+      ],
+      "url": "https://blog.naver.com/happysongpa/224536419857",
+      "sourceUrl": "https://eventmoa.net/event/26493"
+    },
+    {
       "id": "befm_ep8_lighthouse",
       "org": "부산영어방송(BeFM)",
       "title": "[김조한의 처음 듣는 이야긴데 EP 8] 부산의 이색등대 댓글 이벤트",
@@ -6457,6 +6625,37 @@
       ],
       "url": "https://www.youtube.com/watch?v=Heq-AmNkOfo",
       "sourceUrl": "https://eventmoa.net/event/25298"
+    },
+    {
+      "id": "yongsan_diff_jan",
+      "org": "서울특별시 용산구",
+      "title": "용산구소식 2027년 1월호 다른 그림 찾기",
+      "due": "2027-01-12",
+      "dueTime": "23:59",
+      "announce": "",
+      "prize": "기프티콘 **10명**",
+      "meta": [
+        "다른 곳 3곳 클릭 후 응모",
+        "보안문자(캡차) 입력 필요",
+        "발표 2월호 용산구소식"
+      ],
+      "url": "https://www.yongsannews.com/vol603/sub16.html",
+      "sourceUrl": "https://eventmoa.net/event/u1798635733007-8caf7938"
+    },
+    {
+      "id": "kamcotv_marathon",
+      "org": "한국자산관리공사 캠코TV",
+      "title": "출발선 위에 선 사람들 | 10km 마라톤 대회 좋아요 이벤트",
+      "due": "2027-01-13",
+      "dueTime": "",
+      "announce": "2027-01-15",
+      "prize": "BHC 뿌링클+뿌링감자+콜라 1.25L 10명",
+      "meta": [
+        "유튜브 영상 좋아요 누르기",
+        "발표 1/15"
+      ],
+      "url": "https://www.youtube.com/watch?v=IZ4mi3ECgNU",
+      "sourceUrl": "https://eventmoa.net/event/26538"
     },
     {
       "id": "seosan_news_2701",
@@ -6489,6 +6688,22 @@
       ],
       "url": "https://blog.naver.com/andongcity00/224526863180",
       "sourceUrl": "https://eventmoa.net/event/25073"
+    },
+    {
+      "id": "dj_family_aulim",
+      "org": "대전광역시가족센터",
+      "title": "2026년 다문화소식지 《어울림》 구독자 만족도 조사",
+      "due": "2027-01-15",
+      "dueTime": "",
+      "announce": "",
+      "prize": "소정의 선물 **10명**",
+      "meta": [
+        "다문화소식지 구독자 대상",
+        "네이버폼 설문",
+        "발표 공지 없음"
+      ],
+      "url": "https://form.naver.com/response/LILts6UZ5hc",
+      "sourceUrl": "https://eventmoa.net/event/u1798635734940-9d7cc07d"
     },
     {
       "id": "sangju_festival_idea",
@@ -6554,6 +6769,21 @@
       "sourceUrl": "https://eventmoa.net/event/25857"
     },
     {
+      "id": "toeic_survey",
+      "org": "한국토익위원회",
+      "title": "글로벌 시대에 필요한 영어 커뮤니케이션 역량 설문 이벤트",
+      "due": "2027-01-20",
+      "dueTime": "",
+      "announce": "2027-01-27",
+      "prize": "토익·토익스피킹 응시권 등 145명",
+      "meta": [
+        "네이버 블로그 닉네임과 동일 이름 입력",
+        "발표 1/27"
+      ],
+      "url": "https://blog.naver.com/ybm104/224536589295",
+      "sourceUrl": "https://eventmoa.net/event/26498"
+    },
+    {
       "id": "kpfis_openfiscal_beta",
       "org": "한국재정정보원",
       "title": "모두의 재정 개편 기념 베타테스트 이벤트",
@@ -6600,6 +6830,22 @@
       ],
       "url": "https://forms.gle/ZRZKWePok1NqUekM6",
       "sourceUrl": "https://www.facebook.com/lovejunggu/posts/pfbid02FD7xH6oRGuXHAQDvJAmarpSumSjCYhTdZgsa7cyyLfF9MESmKKVKvFjBuhAUXXNl"
+    },
+    {
+      "id": "dj_daedeok_lecture",
+      "org": "대전광역시 대덕구",
+      "title": "평생학습관 야간·주말 및 어린이·청소년 강좌 수요조사",
+      "due": "2027-01-29",
+      "dueTime": "12:00",
+      "announce": "",
+      "prize": "모바일 기프티콘 **100명**",
+      "meta": [
+        "대덕구민·관내 직장인·학생 대상",
+        "네이버폼 설문 약 5분",
+        "1/29 12:00 마감"
+      ],
+      "url": "https://form.naver.com/response/2WpiSan7Ndj",
+      "sourceUrl": "https://eventmoa.net/event/u1798635744340-eae530bd"
     },
     {
       "id": "icouncil_hidden_space",
@@ -6650,6 +6896,22 @@
       "sourceUrl": "http://webzineforyou.com/contents/vol165/sub27.html"
     },
     {
+      "id": "khnmc_foryou_review",
+      "org": "강동경희대학교병원",
+      "title": "〈FOR YOU+〉 겨울호 독자 후기 이벤트",
+      "due": "2027-01-31",
+      "dueTime": "23:30",
+      "announce": "2027-02-08",
+      "prize": "교보문고 기프트카드 2만원권 **3명**",
+      "meta": [
+        "웹진 독자 후기·설문 14문항",
+        "이름·연락처·주소 입력",
+        "발표 2/8"
+      ],
+      "url": "https://form.naver.com/response/9UKdjnOpvcP",
+      "sourceUrl": "https://eventmoa.net/event/u1798635750565-bab2644e"
+    },
+    {
       "id": "meraki_suwon_art",
       "org": "수원시립미술관 (MERAKI)",
       "title": "2027 기념품 아이디어 공모 — 아이디어 한 줄 설문 이벤트",
@@ -6698,6 +6960,22 @@
       "sourceUrl": "https://eventmoa.net/event/u1798520502133-cab10673"
     },
     {
+      "id": "kca_media_survey_2026",
+      "org": "한국방송통신전파진흥원(KCA)",
+      "title": "2026년 《미디어 이슈&트렌드》 웹진 만족도 조사",
+      "due": "2027-01-31",
+      "dueTime": "",
+      "announce": "",
+      "prize": "소정의 선물 **30명**",
+      "meta": [
+        "네이버폼 웹진 만족도 조사(6쪽)",
+        "성함·연락처·성별·연령대·직종 입력",
+        "발표 78호 웹진"
+      ],
+      "url": "https://form.naver.com/response/4YFsW9kHEbL",
+      "sourceUrl": "https://eventmoa.net/event/u1798635754140-d3e8a07d"
+    },
+    {
       "id": "mpm_error",
       "org": "인사혁신처",
       "title": "국민추천제 누리집 오류 및 불편사항 제보 이벤트",
@@ -6711,6 +6989,22 @@
       ],
       "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/index.jsp?boardId=bbs_0000000000000020&category=&cntId=1932&mode=view",
       "sourceUrl": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/index.jsp?boardId=bbs_0000000000000020&category=&cntId=1932&mode=view"
+    },
+    {
+      "id": "kh_propose_vol460",
+      "org": "경희의료원",
+      "title": "웹진 《프러포즈》 2026 겨울호 퀴즈&독자 후기",
+      "due": "2027-02-26",
+      "dueTime": "23:59",
+      "announce": "2027-03-02",
+      "prize": "스타벅스 커피 세트 **10명**",
+      "meta": [
+        "퀴즈 정답 ② 여성, 40~60대",
+        "독자 후기 3문항 작성",
+        "발표 3/2"
+      ],
+      "url": "https://ehistory.cafe24.com/wp/propose_vol460/",
+      "sourceUrl": "https://eventmoa.net/event/u1798635757593-9bc3ef22"
     },
     {
       "id": "bio_quiz",
@@ -6727,6 +7021,22 @@
       ],
       "url": "https://ehistory.cafe24.com/wp/bio202612/",
       "sourceUrl": "https://ehistory.cafe24.com/wp/bio202612/"
+    },
+    {
+      "id": "incheon_2045",
+      "org": "인천광역시",
+      "title": "2045년 인천도시기본계획·생활권계획 시민의견 설문",
+      "due": "2027-07-31",
+      "dueTime": "18:00",
+      "announce": "",
+      "prize": "모바일 기프티콘 5,000원 상당",
+      "meta": [
+        "인천광역시 시민 대상",
+        "약 3분 설문",
+        "발표일 공지 없음"
+      ],
+      "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
+      "sourceUrl": "https://eventmoa.net/event/u1798635759330-65ad68e4"
     }
   ]
 }
